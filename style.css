@@ -6,9 +6,11 @@
   --titre: "Didot", "Bodoni 72", Georgia, serif;
 }
 * { box-sizing: border-box; }
-html, body { margin: 0; height: 100%; }
+/* fond sombre aussi sur <html> : sinon Safari iPad montre du blanc sous la page (barre repliée, écran d’accueil) */
+html { margin: 0; height: 100%; background: #07060b; }
 body {
-  background: radial-gradient(ellipse at center, #2a1840 0%, #120c1e 60%, #07060b 100%);
+  margin: 0; position: fixed; inset: 0;   /* la page colle exactement à l’écran, sans rebond ni défilement */
+  background: #07060b radial-gradient(ellipse at center, #2a1840 0%, #120c1e 60%, #07060b 100%);
   color: var(--creme); font-family: -apple-system, "Segoe UI", system-ui, sans-serif;
   overflow: hidden; touch-action: none;
   -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
@@ -17,7 +19,7 @@ body {
 button { font-family: inherit; cursor: pointer; touch-action: none; }
 
 #table {
-  height: 100dvh; display: grid;
+  height: 100%; display: grid;
   grid-template-columns: 1fr minmax(0, 1.25fr) 1fr;
   grid-template-rows: 1fr 1fr;
   grid-template-areas: "hg centre hd" "bg centre bd";
