@@ -1,0 +1,23 @@
+# Une ligne par titre : Artiste - Titre   (les lignes commençant par # sont ignorées)
+# Pour corriger l'année donnée par Apple : Artiste - Titre | 1982
+# Après modification : python tools/prepare.py  (cherche les extraits Apple et écrit pistes.js)
+Queen - Bohemian Rhapsody
+Michael Jackson - Billie Jean | 1982
+ABBA - Dancing Queen
+Daft Punk - Get Lucky
+Stromae - Alors on danse
+Édith Piaf - La vie en rose
+Jacques Brel - Ne me quitte pas
+Indochine - L'aventurier
+Téléphone - Un autre monde
+Nirvana - Smells Like Teen Spirit
+Adele - Rolling in the Deep
+Dire Straits - Sultans of Swing
+Gloria Gaynor - I Will Survive
+Johnny Hallyday - Allumer le feu
+Mylène Farmer - Désenchantée
+Bee Gees - Stayin' Alive
+Céline Dion - Pour que tu m'aimes encore
+Eagles - Hotel California
+Daniel Balavoine - L'Aziza
+The Police - Every Breath You Take

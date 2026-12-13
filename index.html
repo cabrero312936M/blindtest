@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>Blind Test</title>
+<!-- jeu privé : ne pas apparaître dans les moteurs de recherche -->
+<meta name="robots" content="noindex, nofollow, noarchive">
+<script>document.write('<link rel="stylesheet" href="style.css?t=' + Date.now() + '">');</script>
+</head>
+<body>
+<!-- 4 buzzers aux coins : j0 bas-gauche, j1 bas-droite, j2 haut-droite, j3 haut-gauche (les deux du haut sont retournés) -->
+<div id="table">
+  <div class="buzzer" data-j="3" role="button"></div>
+  <div class="buzzer" data-j="2" role="button"></div>
+  <div class="buzzer" data-j="0" role="button"></div>
+  <div class="buzzer" data-j="1" role="button"></div>
+
+  <section id="centre">
+    <div id="ecran"></div>
+  </section>
+</div>
+
+<audio id="audio" preload="auto" playsinline></audio>
+
+<script>
+  ["pistes.js", "jeu.js"].forEach(f => document.write('<script src="' + f + '?t=' + Date.now() + '"><\/script>'));
+</script>
+</body>
+</html>
