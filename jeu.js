@@ -1,16 +1,34 @@
 /* Blind Test — prototype pour valider le concept sur iPad.
    4 buzzers aux coins. On écoute un extrait Apple de 30 s ; chacun peut buzzer (ou pas).
    « Voir la réponse » au centre ; chaque joueur qui a buzzé dit s'il avait bon (✓ / ✗) ;
-   le premier dans l'ordre des buzz qui avait bon gagne le point. */
+   le premier dans l'ordre des buzz qui avait bon gagne le point.
+   Au démarrage on choisit un thème (pistes/themes.js) ; ses titres sont chargés à ce moment-là
+   (pistes/<thème>.js). Chaque partie tire au hasard des titres pas encore joués sur cet iPad. */
 (() => {
 "use strict";
 
-const PISTES = window.PISTES || [];
+const THEMES = window.THEMES || [];
+let PISTES = [];
 const COULEURS = ["var(--j0)", "var(--j1)", "var(--j2)", "var(--j3)"];
 const CLE_NOMS = "blindtest.noms";
+const CLE_REGLAGES = "blindtest.reglages";
+const CLE_JOUES = id => "blindtest.joues." + id;
+const NB_TITRES = [10, 20, 30, 50];
+// libellé affiché sur les boutons de thème : [gros, petit]
+const LIBELLES = {
+  fr60: ["Années 60", "chanson française"], fr70: ["Années 70", "chanson française"],
+  fr80: ["Années 80", "chanson française"], fr90: ["Années 90", "chanson française"],
+  fr2000: ["Années 2000", "chanson française"], international: ["International", "pop, rock, soul…"],
+  classique: ["Classique", "de Bach à Glass"], jazz: ["Jazz", "swing, bebop, voix…"],
+  bof: ["Musiques de films", "BOF"],
+};
 const audio = document.getElementById("audio");
 const ecran = document.getElementById("ecran");
 const buzzers = [...document.querySelectorAll(".buzzer")].sort((a, b) => a.dataset.j - b.dataset.j);
+
+let reglages = { theme: null, nb: 20 };
+try { Object.assign(reglages, JSON.parse(localStorage.getItem(CLE_REGLAGES)) || {}); } catch (e) {}
+const sauveReglages = () => { try { localStorage.setItem(CLE_REGLAGES, JSON.stringify(reglages)); } catch (e) {} };
 
 let etat = { phase: "accueil", n: 4, joueurs: [], ordre: [], i: 0, file: [], verdicts: {} };
 
@@ -38,12 +56,13 @@ const SON_BUZZ = [[392, 494], [330, 415], [440, 554], [294, 370]];   // un son p
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 function melange(t) { for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; }
 const piste = () => PISTES[etat.ordre[etat.i]];
+const horsJeu = () => etat.phase === "accueil" || etat.phase === "themes";
 const pastille = j => `<span style="background:${COULEURS[j]}">${esc(etat.joueurs[j].nom)}</span>`;
 
 /* ---------- buzzers ---------- */
 function dessineBuzzers() {
   buzzers.forEach((b, j) => {
-    const present = j < etat.n && etat.phase !== "accueil";
+    const present = j < etat.n && !horsJeu();
     b.classList.toggle("absent", !present);
     if (!present) { b.innerHTML = ""; return; }
     const jr = etat.joueurs[j];
@@ -75,7 +94,7 @@ buzzers.forEach((b, j) => {
   b.addEventListener("pointerdown", (e) => {
     const v = e.target.closest(".verdict button");
     if (v) { e.preventDefault(); return verdict(j, v.dataset.v === "1"); }
-    if (j >= etat.n || etat.phase === "accueil") return;
+    if (j >= etat.n || horsJeu()) return;
     b.classList.add("appui");
     buzz(j);
   });
@@ -100,27 +119,83 @@ function verdict(j, bon) {
 }
 
 /* ---------- écrans du centre ---------- */
+const libelle = t => LIBELLES[t.id] || [t.nom, ""];
+const themeCourant = () => THEMES.find(t => t.id === reglages.theme);
+
+// 1er écran : le choix du thème
+function themes() {
+  etat.phase = "themes";
+  audio.pause();
+  ecran.innerHTML = `<h1>Blind Test</h1>
+    <p class="consigne">Choisissez un thème</p>
+    <div class="themes">${THEMES.map(t => {
+      const [gros, petit] = libelle(t);
+      return `<button data-id="${esc(t.id)}" class="${t.id === reglages.theme ? "choisi" : ""}"><b>${esc(gros)}</b>${petit ? `<small>${esc(petit)}</small>` : ""}</button>`;
+    }).join("")}</div>
+    <p class="apple">Extraits musicaux fournis par Apple Music · jeu privé, non commercial</p>`;
+  ecran.querySelectorAll(".themes button").forEach(b => b.onclick = () => choisitTheme(b.dataset.id));
+  dessineBuzzers();
+}
+
+// charge pistes/<thème>.js (une seule fois par thème), puis l'écran des joueurs
+function choisitTheme(id) {
+  reglages.theme = id; sauveReglages();
+  const ouvre = () => { PISTES = (window.PISTES && window.PISTES[id]) || []; accueil(); };
+  if (window.PISTES && window.PISTES[id]) return ouvre();
+  ecran.innerHTML = `<p class="consigne">Chargement des titres…</p>`;
+  const s = document.createElement("script");
+  s.src = `pistes/${encodeURIComponent(id)}.js?t=${Date.now()}`;
+  s.onload = ouvre;
+  s.onerror = () => { ecran.innerHTML = `<p class="consigne">Impossible de charger ce thème. Vérifiez la connexion.</p><button class="discret" id="retour">← Thèmes</button>`; ecran.querySelector("#retour").onclick = themes; };
+  document.head.appendChild(s);
+}
+
+// tire n titres, en priorité ceux pas encore joués sur cet appareil (on repart à zéro quand tout a été joué)
+function tirage(n) {
+  const cle = CLE_JOUES(reglages.theme);
+  let joues; try { joues = new Set(JSON.parse(localStorage.getItem(cle)) || []); } catch (e) { joues = new Set(); }
+  const idx = PISTES.map((_, i) => i);
+  let neufs = melange(idx.filter(i => !joues.has(PISTES[i].extrait)));
+  if (neufs.length < n) {                       // plus assez de titres neufs : on oublie l'historique
+    const deja = melange(idx.filter(i => joues.has(PISTES[i].extrait)));
+    neufs = neufs.concat(deja);
+    joues = new Set();
+  }
+  const choix = neufs.slice(0, n);
+  choix.forEach(i => joues.add(PISTES[i].extrait));
+  try { localStorage.setItem(cle, JSON.stringify([...joues])); } catch (e) {}
+  return choix;
+}
+
+// 2e écran : joueurs et nombre de titres
 function accueil() {
   etat.phase = "accueil";
+  const t = themeCourant();
+  if (!t || !PISTES.length) return themes();
   let noms; try { noms = JSON.parse(localStorage.getItem(CLE_NOMS)); } catch (e) {}
   if (!Array.isArray(noms)) noms = ["Joueur 1", "Joueur 2", "Joueur 3", "Joueur 4"];
   const champs = () => Array.from({ length: etat.n }, (_, j) =>
     `<label><i style="background:${COULEURS[j]}"></i><input value="${esc(noms[j] || "Joueur " + (j + 1))}" data-j="${j}" maxlength="12" autocomplete="off"></label>`).join("");
-  ecran.innerHTML = `<h1>Blind Test</h1>
-    <p class="sous">${PISTES.length} titres · extraits de 30 secondes</p>
+  const [gros, petit] = libelle(t);
+  ecran.innerHTML = `<h1>${esc(gros)}</h1>
+    <p class="sous">${petit ? esc(petit) + " · " : ""}${PISTES.length} titres · extraits de 30 secondes</p>
     <p class="consigne">Combien de joueurs ?</p>
-    <div class="ligne nb">${[1, 2, 3, 4].map(n => `<button data-n="${n}" class="${n === etat.n ? "choisi" : ""}">${n}</button>`).join("")}</div>
+    <div class="ligne nb" data-r="n">${[1, 2, 3, 4].map(n => `<button data-v="${n}" class="${n === etat.n ? "choisi" : ""}">${n}</button>`).join("")}</div>
     <div class="joueurs-reglage">${champs()}</div>
+    <p class="consigne">Combien de titres ?</p>
+    <div class="ligne nb" data-r="nb">${NB_TITRES.map(n => `<button data-v="${n}" class="${n === reglages.nb ? "choisi" : ""}">${n}</button>`).join("")}</div>
     <button class="gros" id="go">Commencer</button>
-    <p class="consigne">iPad posé à plat : un joueur par coin, les buzzers du haut sont retournés.</p>
-    <p class="apple">Extraits musicaux fournis par Apple Music · jeu privé, non commercial</p>`;
+    <button class="discret" id="themes">← Changer de thème</button>
+    <p class="consigne">iPad posé à plat : un joueur par coin, les buzzers du haut sont retournés.</p>`;
   const lit = () => ecran.querySelectorAll("input").forEach(x => { noms[+x.dataset.j] = x.value.trim() || "Joueur " + (+x.dataset.j + 1); });
-  ecran.querySelectorAll(".nb button").forEach(b => b.onclick = () => { lit(); etat.n = +b.dataset.n; accueil(); });
+  ecran.querySelectorAll('[data-r="n"] button').forEach(b => b.onclick = () => { lit(); etat.n = +b.dataset.v; accueil(); });
+  ecran.querySelectorAll('[data-r="nb"] button').forEach(b => b.onclick = () => { lit(); reglages.nb = +b.dataset.v; sauveReglages(); accueil(); });
+  ecran.querySelector("#themes").onclick = () => { lit(); themes(); };
   ecran.querySelector("#go").onclick = () => {
     lit();
     try { localStorage.setItem(CLE_NOMS, JSON.stringify(noms)); } catch (e) {}
     etat.joueurs = noms.slice(0, 4).map(nom => ({ nom, score: 0 }));
-    etat.ordre = melange(PISTES.map((_, i) => i));
+    etat.ordre = tirage(Math.min(reglages.nb, PISTES.length));
     etat.i = 0;
     pret();
   };
@@ -201,8 +276,10 @@ function fin() {
   const tri = etat.joueurs.map((x, j) => ({ ...x, j })).slice(0, etat.n).sort((a, b) => b.score - a.score);
   ecran.innerHTML = `<h1>Résultats</h1>
     <ol class="classement">${tri.map((x, k) => `<li>${["🥇", "🥈", "🥉", "4."][k]} ${pastille(x.j)} ${x.score} point${x.score > 1 ? "s" : ""}</li>`).join("")}</ol>
-    <button class="gros" id="rejouer">Nouvelle partie</button>`;
+    <button class="gros" id="rejouer">Nouvelle partie</button>
+    <button class="discret" id="themes">← Changer de thème</button>`;
   ecran.querySelector("#rejouer").onclick = accueil;
+  ecran.querySelector("#themes").onclick = themes;
   dessineBuzzers();
 }
 
@@ -218,6 +295,6 @@ function erreurAudio(err) {
 })();
 audio.addEventListener("ended", () => { if (etat.phase === "ecoute") dessineEcoute(); });
 
-if (!PISTES.length) ecran.innerHTML = `<h1>Blind Test</h1><p class="consigne">Aucun titre : lancez « python tools/prepare.py ».</p>`;
-else accueil();
+if (!THEMES.length) ecran.innerHTML = `<h1>Blind Test</h1><p class="consigne">Aucun thème : lancez « python tools/prepare.py ».</p>`;
+else themes();
 })();

@@ -1,0 +1,308 @@
+# nom: Musiques de films
+# Compositeur (ou interprète) - Film | année du film @ mots de recherche Apple
+John Williams - Star Wars | 1977 @ john williams star wars main title
+John Williams - Star Wars : La Marche impériale | 1980 @ john williams imperial march
+John Williams - Les Dents de la mer | 1975 @ john williams jaws main title
+John Williams - Indiana Jones (Les Aventuriers de l'arche perdue) | 1981 @ john williams raiders march
+John Williams - E.T. l'extra-terrestre | 1982 @ john williams e t flying theme
+John Williams - Jurassic Park | 1993 @ john williams jurassic park theme
+John Williams - Superman | 1978 @ john williams superman march
+John Williams - Harry Potter à l'école des sorciers | 2001 @ john williams hedwig theme
+John Williams - La Liste de Schindler | 1993 @ john williams schindler list theme
+John Williams - Rencontres du troisième type | 1977 @ john williams close encounters third kind
+John Williams - Maman, j'ai raté l'avion ! | 1990 @ john williams somewhere in my memory
+John Williams - Hook | 1991 @ john williams hook flight to neverland
+John Williams - Il faut sauver le soldat Ryan | 1998 @ john williams hymn to the fallen
+John Williams - Arrête-moi si tu peux | 2002 @ john williams catch me if you can
+Elton John - Le Roi lion (Can You Feel the Love Tonight) | 1994 @ elton john can you feel the love tonight
+Carmen Twillie & Lebo M. - Le Roi lion (Circle of Life) | 1994 @ circle of life lion king
+Hans Zimmer - Gladiator | 2000 @ hans zimmer now we are free
+Klaus Badelt - Pirates des Caraïbes | 2003 @ klaus badelt he's a pirate
+Hans Zimmer - Inception | 2010 @ hans zimmer time inception
+Hans Zimmer - Interstellar | 2014 @ hans zimmer interstellar first step
+Hans Zimmer - The Dark Knight | 2008 @ hans zimmer why so serious
+Hans Zimmer - Rain Man | 1988 @ hans zimmer rain man leaving wallbrook
+Hans Zimmer - Dune | 2021 @ hans zimmer dune paul's dream
+Hans Zimmer - Sherlock Holmes | 2009 @ hans zimmer discombobulate
+James Horner - Titanic | 1997 @ james horner titanic hymn to the sea
+Céline Dion - Titanic (My Heart Will Go On) | 1997 @ celine dion my heart will go on
+James Horner - Braveheart | 1995 @ james horner braveheart main title
+James Horner - Avatar | 2009 @ james horner avatar becoming one of the people
+James Horner - Légendes d'automne | 1994 @ james horner legends of the fall
+James Horner - Apollo 13 | 1995 @ james horner apollo 13 all systems go
+Howard Shore - Le Seigneur des anneaux | 2001 @ howard shore concerning hobbits
+Enya - Le Seigneur des anneaux (May It Be) | 2001 @ enya may it be
+Ennio Morricone - Le Bon, la Brute et le Truand | 1966 @ ennio morricone good bad ugly main title
+Ennio Morricone - Le Bon, la Brute et le Truand : L'Extase de l'or | 1966 @ ennio morricone ecstasy of gold
+Ennio Morricone - Il était une fois dans l'Ouest | 1968 @ ennio morricone once upon a time in the west
+Ennio Morricone - Il était une fois dans l'Ouest : L'Homme à l'harmonica | 1968 @ ennio morricone man with a harmonica
+Ennio Morricone - Pour une poignée de dollars | 1964 @ ennio morricone fistful of dollars titoli
+Ennio Morricone - Et pour quelques dollars de plus | 1965 @ ennio morricone few dollars more
+Ennio Morricone - Mission | 1986 @ ennio morricone gabriel's oboe
+Ennio Morricone - Cinema Paradiso | 1988 @ ennio morricone cinema paradiso love theme
+Ennio Morricone - Il était une fois en Amérique | 1984 @ ennio morricone deborah's theme
+Ennio Morricone - Le Professionnel (Chi Mai) | 1981 @ ennio morricone chi mai
+Ennio Morricone - Les Incorruptibles | 1987 @ ennio morricone untouchables
+Ennio Morricone - Le Clan des Siciliens | 1969 @ ennio morricone clan siciliens
+Ennio Morricone - Mon nom est Personne | 1973 @ ennio morricone my name is nobody
+Ennio Morricone - Les Huit Salopards | 2015 @ ennio morricone hateful eight
+Nino Rota - Le Parrain | 1972 @ nino rota godfather waltz
+Nino Rota - Le Parrain (Love Theme) | 1972 @ nino rota godfather love theme
+Nino Rota - Amarcord | 1973 @ nino rota amarcord
+Nino Rota - La Dolce Vita | 1960 @ nino rota la dolce vita
+Nino Rota - Roméo et Juliette | 1968 @ nino rota romeo juliet what is a youth
+Nino Rota - Huit et demi | 1963 @ nino rota 8 1 2
+Vangelis - Les Chariots de feu | 1981 @ vangelis chariots of fire titles
+Vangelis - Blade Runner | 1982 @ vangelis blade runner end titles
+Vangelis - 1492 : Christophe Colomb | 1992 @ vangelis conquest of paradise
+Maurice Jarre - Lawrence d'Arabie | 1962 @ maurice jarre lawrence of arabia overture
+Maurice Jarre - Le Docteur Jivago | 1965 @ maurice jarre lara's theme
+Maurice Jarre - Ghost | 1990 @ maurice jarre ghost
+The Righteous Brothers - Ghost (Unchained Melody) | 1990 @ righteous brothers unchained melody
+Maurice Jarre - Le Cercle des poètes disparus | 1989 @ maurice jarre dead poets society
+Maurice Jarre - Witness | 1985 @ maurice jarre witness building the barn
+Richard Sanderson - La Boum (Reality) | 1980 @ richard sanderson reality
+Vladimir Cosma - Le Grand Blond avec une chaussure noire | 1972 @ vladimir cosma grand blond chaussure noire
+Vladimir Cosma - Les Aventures de Rabbi Jacob | 1973 @ vladimir cosma rabbi jacob
+Vladimir Cosma - La Chèvre | 1981 @ vladimir cosma la chevre
+Vladimir Cosma - Le Dîner de cons | 1998 @ vladimir cosma diner de cons
+Vladimir Cosma - L'Aile ou la Cuisse | 1976 @ vladimir cosma aile ou la cuisse
+Vladimir Cosma - Diva | 1981 @ vladimir cosma diva sentimental walk
+Vladimir Cosma - Les Compères | 1983 @ vladimir cosma les comperes
+Vladimir Cosma - Le Jouet | 1976 @ vladimir cosma le jouet
+Vladimir Cosma - Un éléphant ça trompe énormément | 1976 @ vladimir cosma elephant trompe
+Vladimir Cosma - Le Bal des casse-pieds | 1992 @ vladimir cosma bal casse pieds
+Vladimir Cosma - La Gloire de mon père | 1990 @ vladimir cosma gloire de mon pere
+Vladimir Cosma - Le Château de ma mère | 1990 @ vladimir cosma chateau de ma mere
+Vladimir Cosma - Les Fugitifs | 1986 @ vladimir cosma les fugitifs
+Vladimir Cosma - Le Distrait | 1970 @ vladimir cosma le distrait
+Vladimir Cosma - P.R.O.F.S. | 1985 @ vladimir cosma profs
+Michel Legrand - Les Parapluies de Cherbourg | 1964 @ michel legrand parapluies de cherbourg
+Michel Legrand - Les Demoiselles de Rochefort | 1967 @ michel legrand chanson des jumelles
+Michel Legrand - L'Affaire Thomas Crown (The Windmills of Your Mind) | 1968 @ windmills of your mind thomas crown
+Michel Legrand - Un été 42 | 1971 @ michel legrand summer of 42
+Michel Legrand - Peau d'âne (Recette pour un cake d'amour) | 1970 @ michel legrand cake d'amour
+Barbra Streisand - Yentl | 1983 @ barbra streisand papa can you hear me
+Francis Lai - Un homme et une femme | 1966 @ francis lai homme et une femme
+Francis Lai - Love Story | 1970 @ francis lai love story theme
+Francis Lai - Vivre pour vivre | 1967 @ francis lai vivre pour vivre
+Francis Lai - Bilitis | 1977 @ francis lai bilitis
+Francis Lai - Le Passager de la pluie | 1970 @ francis lai passager de la pluie
+Georges Delerue - Le Mépris | 1963 @ georges delerue mepris camille
+Georges Delerue - Jules et Jim | 1962 @ georges delerue jules et jim
+Samuel Barber - Platoon (Adagio de Barber) | 1986 @ barber adagio strings platoon
+Georges Delerue - La Nuit américaine | 1973 @ georges delerue nuit americaine
+Philippe Sarde - Les Choses de la vie | 1970 @ philippe sarde choses de la vie
+Philippe Sarde - César et Rosalie | 1972 @ philippe sarde cesar rosalie
+Philippe Sarde - Le Chat | 1971 @ philippe sarde le chat
+François de Roubaix - Les Aventuriers | 1967 @ francois de roubaix les aventuriers
+François de Roubaix - Le Samouraï | 1967 @ francois de roubaix samourai
+François de Roubaix - Le Vieux Fusil | 1975 @ francois de roubaix vieux fusil
+Jean-Claude Petit - Jean de Florette | 1986 @ jean claude petit jean de florette
+Éric Serra - Le Grand Bleu | 1988 @ eric serra grand bleu
+Éric Serra - Léon | 1994 @ eric serra leon
+Éric Serra - Le Cinquième Élément | 1997 @ eric serra diva dance
+Éric Serra - Nikita | 1990 @ eric serra nikita
+Tina Turner - GoldenEye | 1995 @ tina turner goldeneye
+Yann Tiersen - Le Fabuleux Destin d'Amélie Poulain | 2001 @ yann tiersen comptine d un autre ete
+Yann Tiersen - Le Fabuleux Destin d'Amélie Poulain (La valse d'Amélie) | 2001 @ yann tiersen valse d amelie
+Yann Tiersen - Good Bye, Lenin! | 2003 @ yann tiersen good bye lenin summer 78
+Bruno Coulais - Les Choristes | 2004 @ vois sur ton chemin choristes
+Bruno Coulais - Microcosmos | 1996 @ bruno coulais microcosmos
+Ludovico Einaudi - Intouchables | 2011 @ ludovico einaudi fly
+Earth, Wind & Fire - Intouchables (September) | 2011 @ earth wind fire september
+Alexandre Desplat - The Grand Budapest Hotel | 2014 @ alexandre desplat grand budapest
+Alexandre Desplat - La Forme de l'eau | 2017 @ alexandre desplat shape of water
+Alexandre Desplat - Le Discours d'un roi | 2010 @ alexandre desplat king s speech
+Alexandre Desplat - Harry Potter et les Reliques de la Mort | 2010 @ alexandre desplat obliviate
+Ludovic Bource - The Artist | 2011 @ ludovic bource the artist george valentin
+Justin Hurwitz - La La Land | 2016 @ justin hurwitz mia sebastian theme
+Ryan Gosling & Emma Stone - La La Land (City of Stars) | 2016 @ city of stars la la land
+Danny Elfman - Batman | 1989 @ danny elfman batman theme
+Danny Elfman - Edward aux mains d'argent | 1990 @ danny elfman edward scissorhands ice dance
+Danny Elfman - L'Étrange Noël de monsieur Jack | 1993 @ danny elfman this is halloween
+Danny Elfman - Spider-Man | 2002 @ danny elfman spider man main title
+Lalo Schifrin - Mission impossible | 1966 @ lalo schifrin mission impossible
+Alan Silvestri - Retour vers le futur | 1985 @ alan silvestri back to the future
+Alan Silvestri - Forrest Gump | 1994 @ alan silvestri forrest gump suite
+Alan Silvestri - Avengers | 2012 @ alan silvestri avengers
+Alan Silvestri - Qui veut la peau de Roger Rabbit | 1988 @ alan silvestri roger rabbit
+Alan Silvestri - Predator | 1987 @ alan silvestri predator main title
+Jerry Goldsmith - Star Trek | 1979 @ jerry goldsmith star trek main title
+Jerry Goldsmith - La Planète des singes | 1968 @ jerry goldsmith planet of the apes
+Jerry Goldsmith - Alien | 1979 @ jerry goldsmith alien main title
+Jerry Goldsmith - Rambo | 1982 @ jerry goldsmith rambo it's a long road
+Jerry Goldsmith - Basic Instinct | 1992 @ jerry goldsmith basic instinct
+Jerry Goldsmith - La Malédiction (The Omen) | 1976 @ jerry goldsmith ave satani
+Bill Conti - Rocky | 1976 @ bill conti gonna fly now
+Survivor - Rocky III (Eye of the Tiger) | 1982 @ survivor eye of the tiger
+Bill Conti - L'Étoffe des héros | 1983 @ bill conti right stuff
+Monty Norman - James Bond contre Dr No | 1962 @ james bond theme monty norman
+Shirley Bassey - Goldfinger | 1964 @ shirley bassey goldfinger
+Paul McCartney & Wings - Vivre et laisser mourir | 1973 @ paul mccartney wings live and let die
+Adele - Skyfall | 2012 @ adele skyfall
+Duran Duran - Dangereusement vôtre (A View to a Kill) | 1985 @ duran duran view to a kill
+Carly Simon - L'espion qui m'aimait (Nobody Does It Better) | 1977 @ carly simon nobody does it better
+Billie Eilish - Mourir peut attendre (No Time to Die) | 2021 @ billie eilish no time to die
+John Barry - Out of Africa | 1985 @ john barry out of africa main title
+John Barry - Danse avec les loups | 1990 @ john barry dances with wolves john dunbar theme
+John Barry - Macadam Cowboy | 1969 @ john barry midnight cowboy
+John Barry - Au service secret de Sa Majesté | 1969 @ john barry majesty's secret service
+Henry Mancini - Diamants sur canapé (Moon River) | 1961 @ henry mancini moon river
+Henry Mancini - La Panthère rose | 1963 @ henry mancini pink panther theme
+Henry Mancini - Peter Gunn | 1958 @ henry mancini peter gunn
+Henry Mancini - Le Jour du vin et des roses | 1962 @ henry mancini days of wine and roses
+Henry Mancini - Hatari! (Baby Elephant Walk) | 1962 @ henry mancini baby elephant walk
+Elmer Bernstein - Les Sept Mercenaires | 1960 @ elmer bernstein magnificent seven
+Tex Ritter - Le train sifflera trois fois | 1952 @ high noon do not forsake me
+Bernard Herrmann - Psychose | 1960 @ bernard herrmann psycho prelude
+Bernard Herrmann - Vertigo | 1958 @ bernard herrmann vertigo prelude
+Bernard Herrmann - Taxi Driver | 1976 @ bernard herrmann taxi driver
+Bernard Herrmann - La Mort aux trousses | 1959 @ bernard herrmann north by northwest
+Max Steiner - Autant en emporte le vent | 1939 @ max steiner gone with the wind tara
+Dooley Wilson - Casablanca (As Time Goes By) | 1942 @ as time goes by dooley wilson
+Judy Garland - Le Magicien d'Oz (Over the Rainbow) | 1939 @ judy garland over the rainbow
+Gene Kelly - Chantons sous la pluie | 1952 @ gene kelly singin in the rain
+Julie Andrews - Mary Poppins (Supercalifragilisticexpialidocious) | 1964 @ supercalifragilisticexpialidocious
+Julie Andrews - La Mélodie du bonheur | 1965 @ julie andrews sound of music
+Marni Nixon - West Side Story (Tonight) | 1961 @ west side story tonight
+John Travolta & Olivia Newton-John - Grease (You're the One That I Want) | 1978 @ john travolta olivia newton john you're the one that i want
+Bee Gees - La Fièvre du samedi soir (Stayin' Alive) | 1977 @ bee gees stayin alive
+Irene Cara - Fame | 1980 @ irene cara fame
+Irene Cara - Flashdance | 1983 @ irene cara flashdance what a feeling
+Berlin - Top Gun (Take My Breath Away) | 1986 @ berlin take my breath away
+Harold Faltermeyer - Le Flic de Beverly Hills (Axel F) | 1984 @ harold faltermeyer axel f
+Ray Parker Jr. - SOS Fantômes | 1984 @ ray parker jr ghostbusters
+Bill Medley & Jennifer Warnes - Dirty Dancing | 1987 @ time of my life bill medley jennifer warnes
+Patrick Swayze - Dirty Dancing (She's Like the Wind) | 1987 @ patrick swayze she s like the wind
+Simple Minds - The Breakfast Club | 1985 @ simple minds don't you forget about me
+Huey Lewis & The News - Retour vers le futur (The Power of Love) | 1985 @ huey lewis power of love
+Kenny Loggins - Footloose | 1984 @ kenny loggins footloose
+Roy Orbison - Pretty Woman | 1990 @ roy orbison oh pretty woman
+Whitney Houston - Bodyguard | 1992 @ whitney houston i will always love you
+Bryan Adams - Robin des Bois, prince des voleurs | 1991 @ bryan adams everything i do
+Bruce Springsteen - Philadelphia | 1993 @ bruce springsteen streets of philadelphia
+Coolio - Esprits rebelles (Gangsta's Paradise) | 1995 @ coolio gangsta s paradise
+Will Smith - Men in Black | 1997 @ will smith men in black
+Aerosmith - Armageddon | 1998 @ aerosmith don t want to miss a thing
+Prince - Batman (Batdance) | 1989 @ prince batdance
+Pharrell Williams - Moi, moche et méchant 2 (Happy) | 2013 @ pharrell williams happy
+Idina Menzel - La Reine des neiges (Let It Go) | 2013 @ idina menzel let it go
+Anaïs Delva - La Reine des neiges (Libérée, délivrée) | 2013 @ anais delva liberee delivree
+Lady Gaga & Bradley Cooper - A Star Is Born (Shallow) | 2018 @ lady gaga bradley cooper shallow
+Stealers Wheel - Reservoir Dogs (Stuck in the Middle with You) | 1992 @ stealers wheel stuck in the middle with you
+Dick Dale - Pulp Fiction (Misirlou) | 1994 @ dick dale misirlou
+Chuck Berry - Pulp Fiction (You Never Can Tell) | 1994 @ chuck berry you never can tell
+Nancy Sinatra - Kill Bill (Bang Bang) | 2003 @ nancy sinatra bang bang my baby shot me down
+Tomoyasu Hotei - Kill Bill (Battle Without Honor or Humanity) | 2003 @ battle without honor or humanity
+Simon & Garfunkel - Le Lauréat (Mrs. Robinson) | 1967 @ simon garfunkel mrs robinson
+Steppenwolf - Easy Rider (Born to Be Wild) | 1969 @ steppenwolf born to be wild
+Isaac Hayes - Shaft | 1971 @ isaac hayes theme from shaft
+B.J. Thomas - Butch Cassidy et le Kid | 1969 @ raindrops keep fallin on my head
+Marvin Hamlisch - L'Arnaque (The Entertainer) | 1973 @ marvin hamlisch entertainer
+Mike Oldfield - L'Exorciste (Tubular Bells) | 1973 @ mike oldfield tubular bells
+Walter Murphy - La Fièvre du samedi soir (A Fifth of Beethoven) | 1977 @ walter murphy fifth of beethoven
+Giorgio Moroder - Midnight Express | 1978 @ giorgio moroder chase
+Paul Engemann - Scarface (Push It to the Limit) | 1983 @ paul engemann push it to the limit
+Ennio Morricone - Le Marginal | 1983 @ ennio morricone le marginal
+Michel Magne - Fantômas | 1964 @ michel magne fantomas
+Michel Magne - Les Tontons flingueurs | 1963 @ michel magne tontons flingueurs
+Georges Garvarentz - Un taxi pour Tobrouk | 1961 @ taxi pour tobrouk
+Raymond Lefèvre - Le Gendarme de Saint-Tropez | 1964 @ raymond lefevre gendarme de saint tropez
+Raymond Lefèvre - La Soupe aux choux | 1981 @ raymond lefevre soupe aux choux
+Georges Auric - La Grande Vadrouille | 1966 @ georges auric grande vadrouille
+Michel Polnareff - La Folie des grandeurs | 1971 @ michel polnareff folie des grandeurs
+Paul Misraki - Et Dieu… créa la femme | 1956 @ paul misraki et dieu crea la femme
+Serge Gainsbourg - Slogan (La Chanson de Slogan) | 1969 @ serge gainsbourg jane birkin chanson de slogan
+Pierre Bachelet - Emmanuelle | 1974 @ pierre bachelet emmanuelle
+Pierre Bachelet - Histoire d'O | 1975 @ pierre bachelet histoire d o
+Patrick Doyle - Harry Potter et la Coupe de feu | 2005 @ patrick doyle harry in winter
+Howard Shore - Le Hobbit | 2012 @ misty mountains hobbit
+Thomas Newman - American Beauty | 1999 @ thomas newman american beauty dead already
+Thomas Newman - Les Évadés | 1994 @ thomas newman shawshank redemption
+Thomas Newman - Le Monde de Nemo | 2003 @ thomas newman finding nemo wow
+Randy Newman - Toy Story (Je suis ton ami) | 1995 @ randy newman you ve got a friend in me
+Michael Giacchino - Là-haut | 2009 @ michael giacchino married life
+Camille - Ratatouille (Le Festin) | 2007 @ camille le festin
+Michael Giacchino - Les Indestructibles | 2004 @ michael giacchino incredits
+Phil Collins - Tarzan (You'll Be in My Heart) | 1999 @ phil collins you ll be in my heart
+Alan Menken - La Belle et la Bête | 1991 @ beauty and the beast celine dion peabo bryson
+Alan Menken - Aladdin (Ce rêve bleu) | 1992 @ ce reve bleu
+Alan Menken - La Petite Sirène (Sous l'océan) | 1989 @ sous l ocean
+Alan Menken - Pocahontas (L'air du vent) | 1995 @ l air du vent pocahontas
+Phil Harris - Le Livre de la jungle (Il en faut peu pour être heureux) | 1967 @ il en faut peu pour etre heureux
+Louis Prima - Le Livre de la jungle (Être un homme comme vous) | 1967 @ etre un homme comme vous
+Walt Disney - Les Aristochats (Tout le monde veut devenir un cat) | 1970 @ tout le monde veut devenir un cat
+Walt Disney - Blanche-Neige (Heigh-Ho) | 1937 @ heigh ho snow white dwarfs
+Walt Disney - Cendrillon (Bibbidi-Bobbidi-Boo) | 1950 @ bibbidi bobbidi boo
+Walt Disney - Pinocchio (When You Wish Upon a Star) | 1940 @ when you wish upon a star cliff edwards
+Walt Disney - Mary Poppins (Chem Cheminée) | 1964 @ chem cheminee
+Lin-Manuel Miranda - Vaiana (Le bleu lumière) | 2016 @ le bleu lumiere vaiana
+Walt Disney - Encanto (Ne parlons pas de Bruno) | 2021 @ ne parlons pas de bruno
+Joe Hisaishi - Le Voyage de Chihiro | 2001 @ joe hisaishi one summer s day
+Joe Hisaishi - Mon voisin Totoro | 1988 @ joe hisaishi my neighbor totoro
+Joe Hisaishi - Le Château ambulant | 2004 @ joe hisaishi merry go round of life
+Joe Hisaishi - Princesse Mononoké | 1997 @ joe hisaishi princess mononoke
+Hans Zimmer - Kung Fu Panda | 2008 @ kung fu panda oogway ascends
+Smash Mouth - Shrek | 2001 @ smash mouth all star
+John Powell - Dragons | 2010 @ john powell test drive
+Rachel Portman - Le Chocolat | 2000 @ rachel portman chocolat
+Gabriel Yared - Le Patient anglais | 1996 @ gabriel yared english patient
+Gabriel Yared - 37°2 le matin | 1986 @ gabriel yared betty et zorg
+Craig Armstrong - Love Actually | 2003 @ craig armstrong love actually glasgow love theme
+Clint Mansell - Requiem for a Dream | 2000 @ clint mansell lux aeterna
+Gustavo Santaolalla - Le Secret de Brokeback Mountain | 2005 @ gustavo santaolalla the wings
+Dario Marianelli - Orgueil et Préjugés | 2005 @ dario marianelli dawn pride prejudice
+A.R. Rahman - Slumdog Millionaire (Jai Ho) | 2008 @ a r rahman jai ho
+Jóhann Jóhannsson - Une merveilleuse histoire du temps | 2014 @ johann johannsson cambridge 1963
+Ramin Djawadi - Iron Man | 2008 @ ramin djawadi iron man driving with the top down
+Ludwig Göransson - Black Panther | 2018 @ ludwig goransson wakanda
+Ludwig Göransson - Oppenheimer | 2023 @ ludwig goransson can you hear the music
+Hildur Guðnadóttir - Joker | 2019 @ hildur gudnadottir bathroom dance
+Steven Price - Gravity | 2013 @ steven price gravity
+Trent Reznor & Atticus Ross - The Social Network | 2010 @ hand covers bruise
+Mark Isham - Et au milieu coule une rivière | 1992 @ mark isham river runs through it
+Michael Nyman - La Leçon de piano | 1993 @ michael nyman heart asks pleasure first
+Ryuichi Sakamoto - Furyo (Merry Christmas Mr. Lawrence) | 1983 @ ryuichi sakamoto merry christmas mr lawrence
+Ryuichi Sakamoto - Le Dernier Empereur | 1987 @ ryuichi sakamoto last emperor theme
+Zbigniew Preisner - La Double Vie de Véronique | 1991 @ zbigniew preisner double vie de veronique
+Zbigniew Preisner - Trois couleurs : Bleu | 1993 @ zbigniew preisner bleu song for the unification of europe
+Angelo Badalamenti - Twin Peaks | 1990 @ angelo badalamenti twin peaks theme
+Wendy Carlos - Shining | 1980 @ shining main title wendy carlos
+Johann Strauss II - 2001, l'Odyssée de l'espace (Le Beau Danube bleu) | 1968 @ strauss blue danube 2001
+Richard Strauss - 2001, l'Odyssée de l'espace | 1968 @ richard strauss also sprach zarathustra karajan
+Wendy Carlos - Orange mécanique | 1971 @ wendy carlos clockwork orange title music
+Mark Knopfler - Local Hero | 1983 @ mark knopfler going home local hero
+Mark Knopfler - Princess Bride | 1987 @ mark knopfler storybook love
+Peter Gabriel - Birdy | 1984 @ peter gabriel birdy
+Joan Baez - Sacco et Vanzetti (Here's to You) | 1971 @ joan baez here s to you
+Vangelis - Antarctica | 1983 @ vangelis antarctica theme
+Klaus Doldinger - Das Boot | 1981 @ klaus doldinger das boot
+Brad Fiedel - Terminator | 1984 @ brad fiedel terminator theme
+Hans Zimmer - Pearl Harbor | 2001 @ hans zimmer tennessee
+Trevor Jones - Le Dernier des Mohicans | 1992 @ last of the mohicans main title
+Dave Grusin - La Firme | 1993 @ dave grusin firm main title
+Ennio Morricone - Malèna | 2000 @ ennio morricone malena
+Nicola Piovani - La vie est belle | 1997 @ nicola piovani la vita e bella buongiorno principessa
+Luis Bacalov - Le Facteur | 1994 @ luis bacalov il postino
+Stelvio Cipriani - Anonimo Veneziano | 1970 @ stelvio cipriani anonimo veneziano
+Mikis Theodorakis - Zorba le Grec | 1964 @ mikis theodorakis zorba
+Manos Hadjidakis - Jamais le dimanche | 1960 @ manos hadjidakis never on sunday
+Anton Karas - Le Troisième Homme | 1949 @ anton karas third man theme
+Patrick Doyle - Raison et Sentiments | 1995 @ patrick doyle sense sensibility
+Rachel Portman - Emma | 1996 @ rachel portman emma main titles
+Stephen Warbeck - Shakespeare in Love | 1998 @ stephen warbeck shakespeare in love
+Jerry Goldsmith - Gremlins | 1984 @ jerry goldsmith gremlins rag
+Alan Silvestri - Contact | 1997 @ alan silvestri contact
+Whitney Houston & Mariah Carey - Le Prince d'Égypte (When You Believe) | 1998 @ when you believe whitney houston mariah carey
+Jevetta Steele - Bagdad Café (Calling You) | 1987 @ jevetta steele calling you
+Underworld - Trainspotting (Born Slippy) | 1996 @ underworld born slippy nuxx
+Billie Eilish - Barbie (What Was I Made For?) | 2023 @ billie eilish what was i made for
+Jóhann Jóhannsson - Premier contact | 2016 @ johann johannsson arrival heptapod
+Harold Faltermeyer - Top Gun (Top Gun Anthem) | 1986 @ harold faltermeyer top gun anthem
+Danny Elfman - Beetlejuice | 1988 @ danny elfman beetlejuice main titles
+John Carpenter - Halloween | 1978 @ john carpenter halloween theme
+Ramin Djawadi - Pacific Rim | 2013 @ ramin djawadi pacific rim
+Hans Zimmer - Le Roi lion | 1994 @ hans zimmer this land lion king
+Clint Mansell - Moon | 2009 @ clint mansell welcome to lunar industries
+Jerry Goldsmith - Chinatown | 1974 @ jerry goldsmith love theme chinatown

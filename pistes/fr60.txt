@@ -1,0 +1,325 @@
+# nom: Français années 60
+# Une ligne par titre : Artiste - Titre | année   (voir tools/prepare.py pour le format complet)
+Johnny Hallyday - Souvenirs, souvenirs | 1960
+Johnny Hallyday - Retiens la nuit | 1961
+Johnny Hallyday - Viens danser le twist | 1961
+Johnny Hallyday - L'idole des jeunes | 1962
+Johnny Hallyday - Da dou ron ron | 1963
+Johnny Hallyday - Le pénitencier | 1964
+Johnny Hallyday - Noir c'est noir | 1966
+Johnny Hallyday - Cheveux longs et idées courtes | 1966
+Johnny Hallyday - Je suis né dans la rue | 1969
+Johnny Hallyday - Que je t'aime | 1969
+Sylvie Vartan - La plus belle pour aller danser | 1964
+Sylvie Vartan - Comme un garçon | 1967
+Sylvie Vartan - Si je chante | 1963
+Sylvie Vartan - Tous mes copains | 1962
+Sylvie Vartan - 2'35 de bonheur | 1967
+Sylvie Vartan - Irrésistiblement | 1968
+Françoise Hardy - Tous les garçons et les filles | 1962
+Françoise Hardy - Le temps de l'amour | 1962
+Françoise Hardy - Mon amie la rose | 1964
+Françoise Hardy - Comment te dire adieu | 1968
+Françoise Hardy - L'amitié | 1965
+Françoise Hardy - Le premier bonheur du jour | 1963
+Françoise Hardy - Des ronds dans l'eau | 1969
+Serge Gainsbourg - La javanaise | 1963
+Serge Gainsbourg - Comic Strip | 1968
+Serge Gainsbourg - Bonnie and Clyde | 1968
+Serge Gainsbourg - Initials B.B. | 1968
+Serge Gainsbourg - Couleur café | 1964
+Serge Gainsbourg - Elisa | 1969
+Serge Gainsbourg - Je t'aime... moi non plus | 1969
+Jacques Brel - Amsterdam | 1964 @ jacques brel amsterdam olympia
+Jacques Brel - Le plat pays | 1962
+Jacques Brel - Les bourgeois | 1962
+Jacques Brel - Ces gens-là | 1966
+Jacques Brel - Mathilde | 1963
+Jacques Brel - Les vieux | 1963
+Jacques Brel - Madeleine | 1962
+Jacques Brel - Le moribond | 1961
+Jacques Brel - Vesoul | 1968
+Jacques Brel - Bruxelles | 1962
+Georges Brassens - Les copains d'abord | 1964
+Georges Brassens - Supplique pour être enterré à la plage de Sète | 1966
+Georges Brassens - Les trompettes de la renommée | 1962
+Georges Brassens - Le temps ne fait rien à l'affaire | 1961
+Georges Brassens - La non-demande en mariage | 1966
+Charles Aznavour - La bohème | 1965
+Charles Aznavour - Emmenez-moi | 1967
+Charles Aznavour - For me formidable | 1963
+Charles Aznavour - Hier encore | 1964
+Charles Aznavour - Que c'est triste Venise | 1964
+Charles Aznavour - Il faut savoir | 1961
+Charles Aznavour - La mamma | 1963
+Charles Aznavour - Les comédiens | 1962
+Charles Aznavour - Je m'voyais déjà | 1960
+Charles Aznavour - Désormais | 1969
+Charles Aznavour - Tu t'laisses aller | 1960
+Édith Piaf - Non, je ne regrette rien | 1960
+Édith Piaf - Mon Dieu | 1960
+Édith Piaf - À quoi ça sert l'amour | 1962
+Édith Piaf - Les mots d'amour | 1960
+Gilbert Bécaud - Et maintenant | 1961
+Gilbert Bécaud - Nathalie | 1964
+Gilbert Bécaud - L'important c'est la rose | 1967
+Gilbert Bécaud - Dimanche à Orly | 1963
+Claude François - Belles, belles, belles | 1962
+Claude François - Si j'avais un marteau | 1963
+Claude François - Comme d'habitude | 1967
+Claude François - Le jouet extraordinaire | 1968
+Claude François - J'attendrai | 1966
+Claude François - Même si tu revenais | 1965
+Dalida - Itsi bitsi petit bikini | 1960
+Dalida - Le temps des fleurs | 1968
+Dalida - Ciao amore, ciao | 1967
+Dalida - Les enfants du Pirée | 1960
+Dalida - Romantica | 1960
+France Gall - Poupée de cire, poupée de son | 1965
+France Gall - Sacré Charlemagne | 1964
+France Gall - Laisse tomber les filles | 1964
+France Gall - Les sucettes | 1966
+France Gall - Bébé requin | 1967
+France Gall - N'écoute pas les idoles | 1964
+Jacques Dutronc - Et moi, et moi, et moi | 1966
+Jacques Dutronc - Les playboys | 1966
+Jacques Dutronc - Il est cinq heures, Paris s'éveille | 1968
+Jacques Dutronc - Les cactus | 1967
+Jacques Dutronc - J'aime les filles | 1967
+Jacques Dutronc - L'opportuniste | 1968
+Jacques Dutronc - Le responsable | 1968
+Eddy Mitchell - Société anonyme | 1966
+Eddy Mitchell - Toujours un coin qui me rappelle | 1964
+Eddy Mitchell - Be Bop a Lula | 1963
+Les Chaussettes Noires - Daniela | 1961
+Les Chaussettes Noires - Eddie sois bon | 1962
+Les Chats Sauvages - Est-ce que tu le sais | 1961
+Les Chats Sauvages - Twist à Saint-Tropez | 1961
+Richard Anthony - J'entends siffler le train | 1962
+Richard Anthony - Le sirop typhon | 1962
+Richard Anthony - Aranjuez mon amour | 1967
+Richard Anthony - Tchin tchin | 1963
+Richard Anthony - À présent tu peux t'en aller | 1964
+Sheila - L'école est finie | 1963
+Sheila - Le sifflet des copains | 1964
+Sheila - Vous les copains | 1963
+Sheila - Bang bang | 1966
+Sheila - Petite fille de Français moyen | 1968
+Sheila - Adios amor | 1969
+Claude Nougaro - Le jazz et la java | 1962
+Claude Nougaro - Toulouse | 1967
+Claude Nougaro - Cécile ma fille | 1962
+Claude Nougaro - Il faut tourner la page | 1965
+Claude Nougaro - Armstrong | 1965
+Claude Nougaro - Bidonville | 1966
+Claude Nougaro - Le cinéma | 1962
+Jean Ferrat - La montagne | 1964
+Jean Ferrat - Nuit et brouillard | 1963
+Jean Ferrat - Que serais-je sans toi | 1964
+Jean Ferrat - Ma môme | 1960
+Jean Ferrat - Potemkine | 1965
+Jean Ferrat - Nous dormirons ensemble | 1965
+Barbara - Dis, quand reviendras-tu ? | 1964
+Barbara - Göttingen | 1965
+Barbara - Nantes | 1964
+Barbara - Ma plus belle histoire d'amour | 1967
+Barbara - Le mal de vivre | 1965
+Barbara - Une petite cantate | 1965
+Juliette Gréco - Déshabillez-moi | 1967
+Juliette Gréco - Jolie môme | 1961
+Juliette Gréco - Il n'y a plus d'après | 1960
+Léo Ferré - C'est extra | 1969
+Yves Montand - À bicyclette | 1968
+Yves Montand - La bicyclette | 1968
+Serge Reggiani - Il suffirait de presque rien | 1968
+Serge Reggiani - Les loups | 1967
+Serge Reggiani - Le petit garçon | 1967
+Hugues Aufray - Céline | 1966
+Hugues Aufray - Santiano | 1961
+Hugues Aufray - Le petit âne gris | 1968
+Hugues Aufray - Dès que le printemps revient | 1964
+Hugues Aufray - Stewball | 1966
+Hugues Aufray - Adieu monsieur le professeur | 1968
+Antoine - Les élucubrations | 1966
+Antoine - Pourquoi ces canons | 1966
+Michel Polnareff - Love me, please love me | 1966
+Michel Polnareff - La poupée qui fait non | 1966
+Michel Polnareff - L'amour avec toi | 1966
+Michel Polnareff - Le bal des Laze | 1968
+Michel Polnareff - Âme câline | 1967
+Michel Polnareff - Tous les bateaux, tous les oiseaux | 1969
+Christophe - Aline | 1965
+Christophe - Les marionnettes | 1965
+Christophe - Excusez-moi monsieur le professeur | 1966
+Hervé Vilard - Capri c'est fini | 1965
+Hervé Vilard - Mourir ou vivre | 1966
+Adamo - Tombe la neige | 1963
+Adamo - Vous permettez, monsieur ? | 1964
+Adamo - Inch'Allah | 1967
+Adamo - Mes mains sur tes hanches | 1965
+Adamo - Une mèche de cheveux | 1964
+Adamo - Les filles du bord de mer | 1964
+Adamo - Sans toi ma mie | 1962
+Adamo - Le néon | 1965
+Enrico Macias - Adieu mon pays | 1962
+Enrico Macias - Enfants de tous pays | 1963
+Enrico Macias - Les filles de mon pays | 1964
+Enrico Macias - Paris tu m'as pris dans tes bras | 1964
+Enrico Macias - Le mendiant de l'amour | 1966
+Nino Ferrer - Le téléfon | 1967
+Nino Ferrer - Mirza | 1965
+Nino Ferrer - Les cornichons | 1966
+Nino Ferrer - Oh ! hé ! hein ! bon ! | 1966
+Nino Ferrer - Je voudrais être un Noir | 1966
+Joe Dassin - Les Champs-Élysées | 1969
+Joe Dassin - Siffler sur la colline | 1968
+Joe Dassin - Le petit pain au chocolat | 1969
+Joe Dassin - Les Dalton | 1967
+Joe Dassin - Bip-bip | 1967
+Joe Dassin - La bande à Bonnot | 1968
+Joe Dassin - Ça m'avance à quoi | 1966
+Marie Laforêt - Les vendanges de l'amour | 1963
+Marie Laforêt - Mon amour, mon ami | 1967
+Marie Laforêt - La tour de Babel | 1966
+Marie Laforêt - Ivan, Boris et moi | 1967
+Mireille Mathieu - Mon credo | 1966
+Mireille Mathieu - Paris en colère | 1966
+Mireille Mathieu - La dernière valse | 1967
+Mireille Mathieu - Viens dans ma rue | 1966
+Nicole Croisille - Un homme et une femme | 1966
+Pierre Barouh - Samba Saravah | 1966
+Les Parisiennes - Il fait trop beau pour travailler | 1964
+Les Surfs - Reviens vite et oublie | 1964
+Petula Clark - Chariot | 1962
+Petula Clark - Ya ya twist | 1962
+Petula Clark - La nuit n'en finit plus | 1963
+Petula Clark - C'est ma chanson | 1967
+Petula Clark - Dans le temps | 1965
+Frank Alamo - Biche, oh ma biche | 1964
+Frank Alamo - Allo maman bobo | 1963
+Les Compagnons de la Chanson - La marmite | 1962
+Bourvil - La tendresse | 1963
+Bourvil - C'était bien (Le petit bal perdu) | 1961
+Bourvil - Ma petite chanson | 1960
+Line Renaud - Le complexe de la truite | 1961
+Henri Salvador - Zorro est arrivé | 1964
+Henri Salvador - Le lion est mort ce soir | 1962
+Henri Salvador - Juanita banana | 1966
+Henri Salvador - Count Basie | 1966
+Henri Salvador - Syracuse | 1962
+Henri Salvador - Le travail c'est la santé | 1965
+Henri Salvador - Minnie petite souris | 1964
+Les Charlots - Sur la route de Memphis | 1969
+Michel Delpech - Inventaire 66 | 1966
+Michel Delpech - Wight Is Wight | 1969
+Michel Delpech - Chez Laurette | 1965
+Guy Mardel - N'avoue jamais | 1965
+Jean-Claude Pascal - Nous les amoureux | 1961
+Isabelle Aubret - C'est le début du bonheur | 1962
+Isabelle Aubret - Un premier amour | 1962
+Isabelle Aubret - La fanette | 1968
+Isabelle Aubret - C'est beau la vie | 1963
+Jacqueline Taïeb - 7 heures du matin | 1967
+Jacqueline Taïeb - La plus belle chanson | 1967
+Zouzou - Il est parti comme il est venu | 1966
+Brigitte Bardot - Harley Davidson | 1967
+Brigitte Bardot - La madrague | 1963
+Brigitte Bardot - Bubble gum | 1965
+Jeanne Moreau - Le tourbillon | 1962
+Jane Birkin - Jane B. | 1969
+Françoise Hardy - Ma jeunesse fout le camp | 1967
+Françoise Hardy - Voilà | 1967
+Françoise Hardy - Le temps des souvenirs | 1962
+Gilbert Bécaud - Quand il est mort le poète | 1965
+Gilbert Bécaud - Les cerisiers sont blancs | 1965
+Ronnie Bird - Adieu à un ami | 1965
+Ronnie Bird - Fais attention | 1966
+Gillian Hills - Zou bisou bisou | 1961
+Chantal Goya - Laisse-moi | 1965
+Chantal Goya - C'est bien Bernard | 1966
+Michèle Torr - C'est dur d'avoir 16 ans | 1964
+Michèle Torr - Dans mes bras oublie ta peine | 1965
+Nana Mouskouri - Les parapluies de Cherbourg | 1964
+Nana Mouskouri - Le ciel est noir | 1965
+Nana Mouskouri - Roses blanches de Corfou | 1961
+Nana Mouskouri - Au cœur de septembre | 1966
+Georges Moustaki - Le métèque | 1969
+Georges Moustaki - Ma liberté | 1969
+Georges Moustaki - Sarah | 1969
+Guy Béart - Les grands principes | 1965
+Boby Lapointe - Ta Katie t'a quitté | 1960
+Boby Lapointe - Aragon et Castille | 1960
+Boby Lapointe - La maman des poissons | 1969
+Boby Lapointe - Framboise | 1960
+Leny Escudero - Pour une amourette | 1962
+Pierre Perret - Le tord-boyaux | 1963
+Pierre Perret - Les jolies colonies de vacances | 1966
+Pierre Perret - Tonton Cristobal | 1966
+Marcel Amont - Le mexicain | 1967
+Jean-Jacques Debout - Les boutons dorés | 1966
+Johnny Hallyday - Laisse les filles | 1961
+Johnny Hallyday - Pour moi la vie va commencer | 1963
+Johnny Hallyday - Ma guitare | 1963
+Claude François - Mais quand le matin | 1968
+France Gall - Teenie Weenie Boppie | 1967
+France Gall - Ne sois pas si bête | 1963
+France Gall - Attends ou va-t'en | 1965
+Serge Gainsbourg - L'eau à la bouche | 1960
+Serge Gainsbourg - La chanson de Prévert | 1961
+Serge Gainsbourg - Requiem pour un con | 1968
+Serge Gainsbourg - Docteur Jekyll et Monsieur Hyde | 1966
+Serge Gainsbourg - Qui est in, qui est out | 1966
+Georges Brassens - Les deux oncles | 1964
+Georges Brassens - Les funérailles d'antan | 1960
+Georges Brassens - L'orage | 1960
+Georges Brassens - Saturne | 1964
+Georges Brassens - Le petit joueur de flûteau | 1964
+Charles Aznavour - Trousse chemise | 1961
+Charles Aznavour - Paris au mois d'août | 1966
+Charles Aznavour - Isabelle | 1964
+Claude Nougaro - Une petite fille | 1962
+Jean Ferrat - Maria | 1967
+Barbara - La dame brune | 1968
+Barbara - Si la photo est bonne | 1965
+Barbara - À mourir pour mourir | 1964
+Jacques Dutronc - Mini, mini, mini | 1966
+Jacques Dutronc - On nous cache tout, on nous dit rien | 1967
+Jacques Dutronc - Fais pas ci, fais pas ça | 1968
+Jacques Dutronc - La fille du père Noël | 1966
+Dalida - Le petit Gonzalès | 1962
+Dalida - La danse de Zorba | 1965
+Joe Dassin - Marie-Jeanne | 1967
+Joe Dassin - Le chemin de papa | 1969
+Antoine - Je l'appelle Cannelle | 1967
+Hugues Aufray - N'y pense plus, tout est bien | 1965
+Henri Salvador - Faut rigoler | 1960
+Brigitte Fontaine - Comme à la radio | 1969
+Serge Lama - Les ballons rouges | 1967
+Michel Fugain - Je n'aurai pas le temps | 1967
+Robert Charlebois - Lindberg | 1968
+Julien Clerc - La cavalerie | 1968
+Alain Barrière - Elle était si jolie | 1963
+Alain Barrière - Ma vie | 1964
+Jacques Brel - Jef | 1964
+Jacques Brel - Au suivant | 1964
+Jacques Brel - La chanson des vieux amants | 1967
+Jacques Brel - Les bonbons | 1964
+Georges Moustaki - Il est trop tard | 1969
+Françoise Hardy - Et même | 1964
+Sacha Distel - Monsieur Cannibale | 1966
+Sacha Distel - La belle vie | 1964
+Michel Legrand - Les moulins de mon cœur | 1968
+Régine - Les p'tits papiers | 1965
+Jean-François Michael - Adieu jolie Candy | 1969
+Lucky Blondo - Sur ton visage une larme | 1964
+Marie Laforêt - Manchester et Liverpool | 1966
+Mireille Mathieu - C'est ton nom | 1967
+Charles Aznavour - Le temps | 1964
+Gilbert Bécaud - Je reviens te chercher | 1967
+Jacques Brel - Les biches | 1962
+Johnny Hallyday - Elle est terrible | 1962
+Sylvie Vartan - Par amour, par pitié | 1966
+Claude François - Donna Donna | 1964
+Dalida - Avec une poignée de terre | 1961
+Serge Gainsbourg - Ford Mustang | 1968
+Johnny Hallyday - Excuse-moi partenaire | 1965

@@ -1,0 +1,323 @@
+# nom: Classique
+# Compositeur - Œuvre | année de composition @ mots de recherche Apple
+Ludwig van Beethoven - Symphonie n° 5 | 1808 @ beethoven symphony 5 allegro con brio
+Ludwig van Beethoven - Lettre à Élise | 1810 @ beethoven fur elise
+Ludwig van Beethoven - Sonate « Clair de lune » | 1801 @ beethoven moonlight sonata 14 adagio sostenuto
+Ludwig van Beethoven - Symphonie n° 9, « Ode à la joie » | 1824 @ beethoven symphony 9 presto allegro assai
+Ludwig van Beethoven - Symphonie n° 6 « Pastorale » | 1808 @ beethoven symphony 6 pastoral allegro ma non troppo
+Ludwig van Beethoven - Symphonie n° 7, allegretto | 1812 @ beethoven symphony 7 allegretto
+Ludwig van Beethoven - Sonate « Pathétique » | 1798 @ beethoven pathetique adagio cantabile
+Ludwig van Beethoven - Concerto pour piano n° 5 « L'Empereur » | 1809 @ beethoven piano concerto 5 emperor allegro
+Ludwig van Beethoven - Symphonie n° 3 « Héroïque » | 1804 @ beethoven symphony 3 eroica allegro con brio
+Ludwig van Beethoven - Ouverture d'Egmont | 1810 @ beethoven egmont overture
+Ludwig van Beethoven - Concerto pour violon | 1806 @ beethoven violin concerto 61 allegro ma non troppo
+Ludwig van Beethoven - Sonate « Appassionata » | 1805 @ beethoven appassionata allegro assai
+Wolfgang Amadeus Mozart - Une petite musique de nuit | 1787 @ mozart eine kleine nachtmusik allegro
+Wolfgang Amadeus Mozart - Symphonie n° 40 | 1788 @ mozart symphony 40 molto allegro
+Wolfgang Amadeus Mozart - Marche turque | 1783 @ mozart rondo alla turca
+Wolfgang Amadeus Mozart - Requiem, Lacrimosa | 1791 @ mozart requiem lacrimosa
+Wolfgang Amadeus Mozart - Requiem, Dies irae | 1791 @ mozart requiem dies irae
+Wolfgang Amadeus Mozart - La Flûte enchantée, air de la Reine de la nuit | 1791 @ mozart zauberflote holle rache
+Wolfgang Amadeus Mozart - Les Noces de Figaro, ouverture | 1786 @ mozart nozze di figaro overture
+Wolfgang Amadeus Mozart - Concerto pour piano n° 21, andante | 1785 @ mozart piano concerto 21 andante
+Wolfgang Amadeus Mozart - Concerto pour clarinette, adagio | 1791 @ mozart clarinet concerto 622 adagio
+Wolfgang Amadeus Mozart - Symphonie n° 41 « Jupiter » | 1788 @ mozart symphony 41 jupiter allegro vivace
+Wolfgang Amadeus Mozart - Don Giovanni, ouverture | 1787 @ mozart don giovanni overture
+Wolfgang Amadeus Mozart - Sonate pour piano n° 16 | 1788 @ mozart piano sonata 16 545 allegro
+Wolfgang Amadeus Mozart - Ave verum corpus | 1791 @ mozart ave verum corpus
+Wolfgang Amadeus Mozart - Concerto pour flûte et harpe | 1778 @ mozart flute harp concerto allegro
+Wolfgang Amadeus Mozart - Symphonie n° 25 | 1773 @ mozart symphony 25 allegro con brio
+Johann Sebastian Bach - Toccata et fugue en ré mineur | 1708 @ bach toccata and fugue 565 toccata
+Johann Sebastian Bach - Suite pour orchestre n° 3, Air | 1730 @ bach orchestral suite 3 air
+Johann Sebastian Bach - Concerto brandebourgeois n° 3 | 1721 @ bach brandenburg concerto 3 allegro
+Johann Sebastian Bach - Concerto brandebourgeois n° 5 | 1721 @ bach brandenburg concerto 5 allegro
+Johann Sebastian Bach - Concerto brandebourgeois n° 2 | 1721 @ bach brandenburg concerto 2 allegro
+Johann Sebastian Bach - Suite pour violoncelle n° 1, prélude | 1720 @ bach cello suite 1 prelude
+Johann Sebastian Bach - Jésus que ma joie demeure | 1723 @ bach jesu joy of man desiring
+Johann Sebastian Bach - Prélude en do majeur (Clavier bien tempéré) | 1722 @ bach prelude c major 846
+Johann Sebastian Bach - Variations Goldberg, aria | 1741 @ bach goldberg variations aria
+Johann Sebastian Bach - Suite pour orchestre n° 2, Badinerie | 1739 @ bach badinerie
+Johann Sebastian Bach - Concerto pour deux violons | 1731 @ bach concerto two violins 1043 vivace
+Johann Sebastian Bach - Passion selon saint Matthieu, chœur d'ouverture | 1727 @ bach matthaus passion kommt ihr tochter
+Johann Sebastian Bach - Concerto italien | 1735 @ bach italian concerto 971 allegro
+Johann Sebastian Bach - Sicilienne | 1734 @ bach siciliano 1031
+Johann Sebastian Bach - Partita pour violon n° 2, chaconne | 1720 @ bach partita 2 chaconne 1004
+Antonio Vivaldi - Les Quatre Saisons, Le Printemps | 1725 @ vivaldi spring primavera 269 allegro
+Antonio Vivaldi - Les Quatre Saisons, L'Été | 1725 @ vivaldi summer estate 315 presto
+Antonio Vivaldi - Les Quatre Saisons, L'Automne | 1725 @ vivaldi autumn autunno 293 allegro
+Antonio Vivaldi - Les Quatre Saisons, L'Hiver | 1725 @ vivaldi winter inverno 297 allegro non molto
+Antonio Vivaldi - Gloria | 1715 @ vivaldi gloria 589 gloria in excelsis
+Antonio Vivaldi - Concerto pour mandoline | 1725 @ vivaldi mandolin concerto 425 allegro
+Antonio Vivaldi - Nisi Dominus, Cum dederit | 1716 @ vivaldi nisi dominus cum dederit
+Johann Pachelbel - Canon en ré majeur | 1680 @ pachelbel canon
+Tomaso Albinoni - Adagio en sol mineur | 1958 @ albinoni adagio g minor
+Georg Friedrich Haendel - Le Messie, Alléluia | 1741 @ handel messiah hallelujah
+Georg Friedrich Haendel - Water Music, Hornpipe | 1717 @ handel water music hornpipe
+Georg Friedrich Haendel - Musique pour les feux d'artifice royaux | 1749 @ handel fireworks rejouissance
+Georg Friedrich Haendel - Sarabande | 1733 @ handel sarabande
+Georg Friedrich Haendel - L'Arrivée de la reine de Saba | 1749 @ handel arrival queen sheba
+Georg Friedrich Haendel - Rinaldo, Lascia ch'io pianga | 1711 @ handel lascia pianga
+Georg Friedrich Haendel - Xerxès, Ombra mai fu | 1738 @ handel ombra mai fu
+Georg Friedrich Haendel - Zadok le prêtre | 1727 @ handel zadok the priest
+Jean-Philippe Rameau - Les Indes galantes, Danse des sauvages | 1735 @ rameau indes galantes sauvages
+Jean-Baptiste Lully - Marche pour la cérémonie des Turcs | 1670 @ lully marche ceremonie turcs
+Marc-Antoine Charpentier - Te Deum, prélude | 1690 @ charpentier te deum prelude
+Henry Purcell - Didon et Énée, lamento de Didon | 1689 @ purcell dido lament
+Henry Purcell - Musique pour les funérailles de la reine Mary | 1695 @ purcell funeral queen mary march
+Jeremiah Clarke - Prince of Denmark's March | 1700 @ clarke trumpet voluntary prince of denmark
+François Couperin - Les Barricades mystérieuses | 1717 @ couperin barricades mysterieuses
+Joseph Haydn - Symphonie n° 94 « La Surprise » | 1791 @ haydn symphony 94 surprise andante
+Joseph Haydn - Concerto pour trompette | 1796 @ haydn trumpet concerto allegro
+Joseph Haydn - Quatuor « L'Empereur » | 1797 @ haydn emperor quartet poco adagio
+Luigi Boccherini - Menuet | 1771 @ boccherini minuet
+Franz Schubert - Ave Maria | 1825 @ schubert ave maria
+Franz Schubert - Symphonie n° 8 « Inachevée » | 1822 @ schubert symphony 8 unfinished allegro moderato
+Franz Schubert - Sérénade | 1828 @ schubert standchen
+Franz Schubert - Quintette « La Truite » | 1819 @ schubert trout quintet andantino
+Franz Schubert - Moment musical n° 3 | 1828 @ schubert moment musical 3
+Franz Schubert - Trio n° 2, andante con moto | 1827 @ schubert piano trio 2 andante con moto
+Franz Schubert - Le Roi des aulnes | 1815 @ schubert erlkonig
+Franz Schubert - Impromptu op. 90 n° 3 | 1827 @ schubert impromptu 90 3
+Felix Mendelssohn - Marche nuptiale | 1842 @ mendelssohn wedding march
+Felix Mendelssohn - Concerto pour violon | 1844 @ mendelssohn violin concerto 64 allegro molto appassionato
+Felix Mendelssohn - Symphonie n° 4 « Italienne » | 1833 @ mendelssohn symphony 4 italian allegro vivace
+Felix Mendelssohn - Les Hébrides | 1830 @ mendelssohn hebrides overture
+Frédéric Chopin - Nocturne op. 9 n° 2 | 1832 @ chopin nocturne 9 2
+Frédéric Chopin - Valse du petit chien | 1847 @ chopin minute waltz 64 1
+Frédéric Chopin - Polonaise héroïque | 1842 @ chopin polonaise 53
+Frédéric Chopin - Prélude « La goutte d'eau » | 1839 @ chopin prelude 28 15
+Frédéric Chopin - Étude « Révolutionnaire » | 1831 @ chopin etude 10 12
+Frédéric Chopin - Fantaisie-Impromptu | 1834 @ chopin fantaisie impromptu
+Frédéric Chopin - Marche funèbre | 1839 @ chopin sonata 2 marche funebre
+Frédéric Chopin - Étude op. 10 n° 3 « Tristesse » | 1832 @ chopin etude 10 3
+Frédéric Chopin - Valse op. 64 n° 2 | 1847 @ chopin waltz 64 2
+Frédéric Chopin - Ballade n° 1 | 1835 @ chopin ballade 1 23
+Frédéric Chopin - Concerto pour piano n° 1, romance | 1830 @ chopin piano concerto 1 romance larghetto
+Frédéric Chopin - Nocturne en do dièse mineur (posthume) | 1830 @ chopin nocturne c sharp minor posth
+Robert Schumann - Rêverie | 1838 @ schumann traumerei
+Robert Schumann - Concerto pour piano | 1845 @ schumann piano concerto 54 allegro affettuoso
+Franz Liszt - Rêve d'amour | 1850 @ liszt liebestraum 3
+Franz Liszt - Rhapsodie hongroise n° 2 | 1847 @ liszt hungarian rhapsody 2
+Franz Liszt - La Campanella | 1851 @ liszt campanella
+Franz Liszt - Consolation n° 3 | 1850 @ liszt consolation 3
+Johannes Brahms - Danse hongroise n° 5 | 1869 @ brahms hungarian dance 5
+Johannes Brahms - Berceuse | 1868 @ brahms wiegenlied
+Johannes Brahms - Symphonie n° 3, poco allegretto | 1883 @ brahms symphony 3 poco allegretto
+Johannes Brahms - Concerto pour violon | 1878 @ brahms violin concerto 77 allegro non troppo
+Johannes Brahms - Symphonie n° 1, finale | 1876 @ brahms symphony 1 allegro non troppo ma con brio
+Johann Strauss II - Le Beau Danube bleu | 1867 @ strauss blue danube
+Johann Strauss II - La Chauve-Souris, ouverture | 1874 @ strauss fledermaus overture
+Johann Strauss II - Pizzicato Polka | 1869 @ strauss pizzicato polka
+Johann Strauss II - Valse de l'Empereur | 1889 @ strauss kaiser walzer
+Johann Strauss II - Tritsch-Tratsch-Polka | 1858 @ strauss tritsch tratsch polka
+Johann Strauss II - Sang viennois | 1873 @ strauss wiener blut
+Johann Strauss I - Marche de Radetzky | 1848 @ strauss radetzky march
+Piotr Ilitch Tchaïkovski - Le Lac des cygnes, scène | 1876 @ tchaikovsky swan lake scene
+Piotr Ilitch Tchaïkovski - Le Lac des cygnes, danse des petits cygnes | 1876 @ tchaikovsky swan lake dance little swans
+Piotr Ilitch Tchaïkovski - Casse-Noisette, danse de la fée Dragée | 1892 @ tchaikovsky nutcracker sugar plum fairy
+Piotr Ilitch Tchaïkovski - Casse-Noisette, valse des fleurs | 1892 @ tchaikovsky nutcracker waltz flowers
+Piotr Ilitch Tchaïkovski - Casse-Noisette, marche | 1892 @ tchaikovsky nutcracker march
+Piotr Ilitch Tchaïkovski - Casse-Noisette, danse russe (Trepak) | 1892 @ tchaikovsky nutcracker trepak
+Piotr Ilitch Tchaïkovski - Concerto pour piano n° 1 | 1875 @ tchaikovsky piano concerto 1 allegro non troppo e molto maestoso
+Piotr Ilitch Tchaïkovski - Ouverture 1812 | 1880 @ tchaikovsky 1812 overture
+Piotr Ilitch Tchaïkovski - La Belle au bois dormant, valse | 1889 @ tchaikovsky sleeping beauty waltz
+Piotr Ilitch Tchaïkovski - Concerto pour violon | 1878 @ tchaikovsky violin concerto 35 allegro moderato
+Piotr Ilitch Tchaïkovski - Symphonie n° 6 « Pathétique » | 1893 @ tchaikovsky symphony 6 pathetique adagio
+Piotr Ilitch Tchaïkovski - Roméo et Juliette | 1880 @ tchaikovsky romeo juliet fantasy overture
+Antonín Dvořák - Symphonie du Nouveau Monde, finale | 1893 @ dvorak symphony 9 new world allegro con fuoco
+Antonín Dvořák - Symphonie du Nouveau Monde, largo | 1893 @ dvorak symphony 9 new world largo
+Antonín Dvořák - Humoresque | 1894 @ dvorak humoresque
+Antonín Dvořák - Danse slave n° 8 | 1878 @ dvorak slavonic dance 8
+Antonín Dvořák - Rusalka, chant à la lune | 1901 @ dvorak rusalka song to the moon
+Bedřich Smetana - La Moldau | 1874 @ smetana moldau vltava
+Edvard Grieg - Peer Gynt, Au matin | 1875 @ grieg peer gynt morning
+Edvard Grieg - Peer Gynt, Dans l'antre du roi de la montagne | 1875 @ grieg hall mountain king
+Edvard Grieg - Concerto pour piano | 1868 @ grieg piano concerto 16 allegro molto moderato
+Edvard Grieg - Peer Gynt, chanson de Solveig | 1875 @ grieg solveig song
+Edvard Grieg - Peer Gynt, danse d'Anitra | 1875 @ grieg anitra dance
+Jean Sibelius - Finlandia | 1899 @ sibelius finlandia
+Jean Sibelius - Valse triste | 1904 @ sibelius valse triste
+Jean Sibelius - Karelia, alla marcia | 1893 @ sibelius karelia alla marcia
+Modeste Moussorgski - Une nuit sur le mont Chauve | 1867 @ mussorgsky night bald mountain
+Modeste Moussorgski - Tableaux d'une exposition, La Grande Porte de Kiev | 1874 @ mussorgsky pictures exhibition great gate kiev
+Modeste Moussorgski - Tableaux d'une exposition, Promenade | 1874 @ mussorgsky pictures exhibition promenade
+Nikolaï Rimski-Korsakov - Le Vol du bourdon | 1900 @ rimsky korsakov flight bumblebee
+Nikolaï Rimski-Korsakov - Shéhérazade | 1888 @ rimsky korsakov scheherazade sea sinbad ship
+Nikolaï Rimski-Korsakov - Capriccio espagnol | 1887 @ rimsky korsakov capriccio espagnol
+Alexandre Borodine - Danses polovtsiennes | 1890 @ borodin polovtsian dances
+Alexandre Borodine - Dans les steppes de l'Asie centrale | 1880 @ borodin steppes central asia
+Sergueï Rachmaninov - Concerto pour piano n° 2 | 1901 @ rachmaninoff piano concerto 2 moderato
+Sergueï Rachmaninov - Rhapsodie sur un thème de Paganini, variation 18 | 1934 @ rachmaninoff rhapsody paganini variation 18
+Sergueï Rachmaninov - Prélude en do dièse mineur | 1892 @ rachmaninoff prelude c sharp minor
+Sergueï Rachmaninov - Vocalise | 1912 @ rachmaninoff vocalise
+Sergueï Prokofiev - Roméo et Juliette, danse des chevaliers | 1935 @ prokofiev romeo juliet dance knights
+Sergueï Prokofiev - Pierre et le Loup | 1936 @ prokofiev peter wolf
+Sergueï Prokofiev - Symphonie classique | 1917 @ prokofiev symphony 1 classical allegro
+Sergueï Prokofiev - Lieutenant Kijé, Troïka | 1934 @ prokofiev lieutenant kije troika
+Dmitri Chostakovitch - Valse n° 2 | 1938 @ shostakovich waltz 2 jazz suite
+Dmitri Chostakovitch - Symphonie n° 5, finale | 1937 @ shostakovich symphony 5 allegro non troppo
+Igor Stravinsky - Le Sacre du printemps | 1913 @ stravinsky rite spring augurs
+Igor Stravinsky - L'Oiseau de feu, finale | 1910 @ stravinsky firebird finale
+Igor Stravinsky - L'Oiseau de feu, danse infernale | 1910 @ stravinsky firebird infernal dance
+Aram Khatchatourian - Danse du sabre | 1942 @ khachaturian sabre dance
+Aram Khatchatourian - Spartacus, adagio | 1954 @ khachaturian spartacus adagio
+Aram Khatchatourian - Mascarade, valse | 1941 @ khachaturian masquerade waltz
+Giuseppe Verdi - La Traviata, Libiamo | 1853 @ verdi traviata libiamo
+Giuseppe Verdi - Nabucco, Va pensiero | 1842 @ verdi nabucco va pensiero
+Giuseppe Verdi - Aïda, marche triomphale | 1871 @ verdi aida triumphal march
+Giuseppe Verdi - Rigoletto, La donna è mobile | 1851 @ verdi rigoletto donna mobile
+Giuseppe Verdi - Requiem, Dies irae | 1874 @ verdi requiem dies irae
+Giuseppe Verdi - Le Trouvère, chœur des enclumes | 1853 @ verdi trovatore anvil chorus
+Giuseppe Verdi - La Force du destin, ouverture | 1862 @ verdi forza destino overture
+Giacomo Puccini - Turandot, Nessun dorma | 1926 @ puccini turandot nessun dorma
+Giacomo Puccini - Gianni Schicchi, O mio babbino caro | 1918 @ puccini gianni schicchi babbino caro
+Giacomo Puccini - La Bohème, Che gelida manina | 1896 @ puccini boheme gelida manina
+Giacomo Puccini - Madame Butterfly, Un bel dì | 1904 @ puccini butterfly un bel di
+Giacomo Puccini - Tosca, E lucevan le stelle | 1900 @ puccini tosca lucevan stelle
+Giacomo Puccini - Madame Butterfly, chœur à bouche fermée | 1904 @ puccini butterfly humming chorus
+Gioachino Rossini - Guillaume Tell, ouverture | 1829 @ rossini william tell overture
+Gioachino Rossini - Le Barbier de Séville, Largo al factotum | 1816 @ rossini barbiere largo al factotum
+Gioachino Rossini - Le Barbier de Séville, ouverture | 1816 @ rossini barbiere overture
+Gioachino Rossini - La Pie voleuse, ouverture | 1817 @ rossini gazza ladra overture
+Gaetano Donizetti - L'Élixir d'amour, Una furtiva lagrima | 1832 @ donizetti elisir furtiva lagrima
+Pietro Mascagni - Cavalleria rusticana, intermezzo | 1890 @ mascagni cavalleria rusticana intermezzo
+Ruggero Leoncavallo - Paillasse, Vesti la giubba | 1892 @ leoncavallo pagliacci vesti giubba
+Vincenzo Bellini - Norma, Casta diva | 1831 @ bellini norma casta diva
+Amilcare Ponchielli - La Danse des heures | 1876 @ ponchielli dance hours
+Richard Wagner - La Chevauchée des Walkyries | 1856 @ wagner ride valkyries
+Richard Wagner - Tannhäuser, chœur des pèlerins | 1845 @ wagner tannhauser pilgrims chorus
+Richard Wagner - Lohengrin, chœur nuptial | 1850 @ wagner lohengrin bridal chorus
+Richard Wagner - Les Maîtres chanteurs, prélude | 1868 @ wagner meistersinger prelude
+Richard Wagner - Tristan et Isolde, prélude | 1859 @ wagner tristan isolde prelude
+Richard Strauss - Ainsi parlait Zarathoustra | 1896 @ strauss also sprach zarathustra sunrise
+Gustav Mahler - Symphonie n° 5, adagietto | 1902 @ mahler symphony 5 adagietto
+Gustav Mahler - Symphonie n° 1, Titan | 1888 @ mahler symphony 1 titan
+Anton Bruckner - Symphonie n° 4 « Romantique » | 1874 @ bruckner symphony 4 romantic
+Carl Orff - Carmina Burana, O Fortuna | 1936 @ orff carmina burana o fortuna
+Edward Elgar - Pomp and Circumstance, marche n° 1 | 1901 @ elgar pomp circumstance march 1
+Edward Elgar - Variations Enigma, Nimrod | 1899 @ elgar enigma nimrod
+Edward Elgar - Salut d'amour | 1888 @ elgar salut d amour
+Edward Elgar - Concerto pour violoncelle | 1919 @ elgar cello concerto adagio moderato
+Gustav Holst - Les Planètes, Mars | 1916 @ holst planets mars
+Gustav Holst - Les Planètes, Jupiter | 1916 @ holst planets jupiter
+Samuel Barber - Adagio pour cordes | 1936 @ barber adagio strings
+George Gershwin - Rhapsody in Blue | 1924 @ gershwin rhapsody in blue
+George Gershwin - Un Américain à Paris | 1928 @ gershwin american in paris
+Aaron Copland - Fanfare for the Common Man | 1942 @ copland fanfare common man
+Aaron Copland - Appalachian Spring | 1944 @ copland appalachian spring simple gifts
+Leonard Bernstein - Candide, ouverture | 1956 @ bernstein candide overture
+Scott Joplin - The Entertainer | 1902 @ joplin entertainer
+Scott Joplin - Maple Leaf Rag | 1899 @ joplin maple leaf rag
+Claude Debussy - Clair de lune | 1905 @ debussy clair de lune
+Claude Debussy - Prélude à l'après-midi d'un faune | 1894 @ debussy prelude apres midi faune
+Claude Debussy - La Mer | 1905 @ debussy la mer jeux de vagues
+Claude Debussy - La Fille aux cheveux de lin | 1910 @ debussy fille cheveux lin
+Claude Debussy - Arabesque n° 1 | 1891 @ debussy arabesque 1
+Claude Debussy - Golliwogg's Cakewalk | 1908 @ debussy golliwogg cakewalk
+Claude Debussy - Rêverie | 1890 @ debussy reverie
+Maurice Ravel - Boléro | 1928 @ ravel bolero
+Maurice Ravel - Pavane pour une infante défunte | 1899 @ ravel pavane infante defunte
+Maurice Ravel - Concerto pour piano en sol, adagio | 1931 @ ravel piano concerto g adagio assai
+Maurice Ravel - Daphnis et Chloé, lever du jour | 1912 @ ravel daphnis chloe lever du jour
+Maurice Ravel - La Valse | 1920 @ ravel la valse
+Maurice Ravel - Le Tombeau de Couperin, prélude | 1917 @ ravel tombeau couperin prelude
+Erik Satie - Gymnopédie n° 1 | 1888 @ satie gymnopedie 1 lent et douloureux
+Erik Satie - Gnossienne n° 1 | 1890 @ satie gnossienne 1
+Erik Satie - Je te veux | 1897 @ satie je te veux
+Camille Saint-Saëns - Le Carnaval des animaux, Le Cygne | 1886 @ saint saens carnaval animaux cygne
+Camille Saint-Saëns - Le Carnaval des animaux, Aquarium | 1886 @ saint saens carnaval animaux aquarium
+Camille Saint-Saëns - Le Carnaval des animaux, Introduction et marche royale du lion | 1886 @ saint saens carnaval animaux marche royale lion
+Camille Saint-Saëns - Danse macabre | 1874 @ saint saens danse macabre
+Camille Saint-Saëns - Symphonie n° 3 « avec orgue » | 1886 @ saint saens symphony 3 organ maestoso
+Camille Saint-Saëns - Samson et Dalila, Mon cœur s'ouvre à ta voix | 1877 @ saint saens samson dalila mon coeur
+Camille Saint-Saëns - Introduction et rondo capriccioso | 1863 @ saint saens introduction rondo capriccioso
+Georges Bizet - Carmen, Habanera | 1875 @ bizet carmen habanera
+Georges Bizet - Carmen, Les Toréadors | 1875 @ bizet carmen toreadors
+Georges Bizet - Carmen, Air du toréador | 1875 @ bizet carmen toreador
+Georges Bizet - Carmen, prélude | 1875 @ bizet carmen prelude
+Georges Bizet - L'Arlésienne, Farandole | 1872 @ bizet arlesienne farandole
+Georges Bizet - Les Pêcheurs de perles, Au fond du temple saint | 1863 @ bizet pecheurs perles au fond du temple saint
+Léo Delibes - Lakmé, duo des fleurs | 1883 @ delibes lakme flower duet
+Léo Delibes - Coppélia, valse | 1870 @ delibes coppelia waltz
+Jacques Offenbach - Orphée aux Enfers, galop infernal (French cancan) | 1858 @ offenbach orpheus underworld galop
+Jacques Offenbach - Les Contes d'Hoffmann, barcarolle | 1881 @ offenbach hoffmann barcarolle
+Charles Gounod - Faust, air des bijoux | 1859 @ gounod faust jewel song
+Charles Gounod - Ave Maria | 1859 @ gounod ave maria
+Charles Gounod - Marche funèbre d'une marionnette | 1872 @ gounod funeral march marionette
+Jules Massenet - Thaïs, méditation | 1894 @ massenet thais meditation
+Gabriel Fauré - Pavane | 1887 @ faure pavane
+Gabriel Fauré - Requiem, Pie Jesu | 1888 @ faure requiem pie jesu
+Gabriel Fauré - Après un rêve | 1877 @ faure apres un reve
+Gabriel Fauré - Sicilienne | 1898 @ faure sicilienne
+Gabriel Fauré - Cantique de Jean Racine | 1865 @ faure cantique jean racine
+Paul Dukas - L'Apprenti sorcier | 1897 @ dukas apprenti sorcier
+Emmanuel Chabrier - España | 1883 @ chabrier espana
+Hector Berlioz - Symphonie fantastique, marche au supplice | 1830 @ berlioz symphonie fantastique marche supplice
+Hector Berlioz - La Damnation de Faust, marche hongroise | 1846 @ berlioz damnation faust marche hongroise
+Adolphe Adam - Minuit, chrétiens | 1847 @ adam minuit chretiens
+Charles-Marie Widor - Symphonie pour orgue n° 5, toccata | 1879 @ widor toccata
+Francis Poulenc - Les Chemins de l'amour | 1940 @ poulenc chemins amour
+Arthur Honegger - Pacific 231 | 1923 @ honegger pacific 231
+Darius Milhaud - Le Bœuf sur le toit | 1920 @ milhaud boeuf sur le toit
+Manuel de Falla - Danse rituelle du feu | 1915 @ falla ritual fire dance
+Joaquín Rodrigo - Concierto de Aranjuez, adagio | 1939 @ rodrigo concierto aranjuez adagio
+Isaac Albéniz - Asturias | 1892 @ albeniz asturias leyenda
+Enrique Granados - Danse espagnole n° 5 « Andaluza » | 1890 @ granados danza espanola 5 andaluza
+Francisco Tárrega - Souvenirs de l'Alhambra | 1896 @ tarrega recuerdos alhambra
+Pablo de Sarasate - Airs bohémiens | 1878 @ sarasate zigeunerweisen
+Niccolò Paganini - Caprice n° 24 | 1817 @ paganini caprice 24
+Niccolò Paganini - La Campanella (Concerto n° 2) | 1826 @ paganini violin concerto 2 campanella
+Max Bruch - Concerto pour violon n° 1 | 1866 @ bruch violin concerto 1 adagio
+Jacques Offenbach - Les Larmes de Jacqueline | 1853 @ offenbach larmes jacqueline
+Giuseppe Tartini - Sonate « Le Trille du diable » | 1749 @ tartini devil trill
+Arcangelo Corelli - Concerto pour la nuit de Noël | 1714 @ corelli christmas concerto
+Giovanni Battista Pergolesi - Stabat Mater | 1736 @ pergolesi stabat mater dolorosa
+Gregorio Allegri - Miserere | 1638 @ allegri miserere
+Claudio Monteverdi - L'Orfeo, toccata | 1607 @ monteverdi orfeo toccata
+Benedetto Marcello - Concerto pour hautbois, adagio | 1717 @ marcello oboe concerto adagio
+Christoph Willibald Gluck - Orphée et Eurydice, danse des esprits bienheureux | 1762 @ gluck dance blessed spirits
+Wolfgang Amadeus Mozart - Così fan tutte, Soave sia il vento | 1790 @ mozart cosi fan tutte soave sia il vento
+Wolfgang Amadeus Mozart - La Flûte enchantée, air de Papageno | 1791 @ mozart zauberflote vogelfanger
+Ludwig van Beethoven - Fidelio, chœur des prisonniers | 1805 @ beethoven fidelio prisoners chorus
+Engelbert Humperdinck - Hansel et Gretel, prière du soir | 1893 @ humperdinck hansel gretel abendsegen
+Ottorino Respighi - Les Pins de Rome | 1924 @ respighi pines rome appian way
+Ottorino Respighi - Airs et danses antiques, suite n° 3 | 1931 @ respighi ancient airs dances 3 siciliana
+Arvo Pärt - Spiegel im Spiegel | 1978 @ part spiegel im spiegel
+Philip Glass - Metamorphosis One | 1988 @ glass metamorphosis one
+Michael Nyman - The Heart Asks Pleasure First | 1993 @ nyman heart asks pleasure first
+Steve Reich - Music for 18 Musicians | 1976 @ reich music 18 musicians pulses
+Henryk Górecki - Symphonie n° 3, lento | 1976 @ gorecki symphony 3 sorrowful songs lento
+Karl Jenkins - Palladio | 1996 @ karl jenkins palladio i allegretto
+Karl Jenkins - The Armed Man, Benedictus | 1999 @ jenkins armed man benedictus
+Léon Boëllmann - Suite gothique, toccata | 1895 @ boellmann suite gothique toccata
+Jean-Joseph Mouret - Rondeau | 1729 @ mouret rondeau
+Marc-Antoine Charpentier - Te Deum, marche | 1690 @ charpentier te deum
+Johann Sebastian Bach - Concerto pour violon en la mineur | 1730 @ bach violin concerto a minor 1041 allegro
+Johann Sebastian Bach - Cantate BWV 147, chœur | 1723 @ bach 147 herz und mund
+Johann Sebastian Bach - Messe en si mineur, Kyrie | 1749 @ bach mass b minor kyrie
+Franz von Suppé - Cavalerie légère, ouverture | 1866 @ suppe light cavalry overture
+Franz von Suppé - Poète et Paysan, ouverture | 1846 @ suppe poet peasant overture
+Franz Lehár - La Veuve joyeuse, valse | 1905 @ lehar merry widow waltz
+Emil Waldteufel - Les Patineurs | 1882 @ waldteufel skaters waltz
+Jacques Offenbach - La Vie parisienne, ouverture | 1866 @ offenbach vie parisienne
+Julius Fučík - Entrée des gladiateurs | 1897 @ fucik entry gladiators
+John Philip Sousa - The Stars and Stripes Forever | 1896 @ sousa stars and stripes forever march
+Ludwig van Beethoven - Symphonie n° 9, Ode à la joie (chœur) | 1824 @ beethoven symphony 9 freude schoner gotterfunken
+Wolfgang Amadeus Mozart - Sonate pour piano n° 11, Andante grazioso | 1783 @ mozart piano sonata 11 331 andante grazioso
+Joseph Haydn - Concerto pour violoncelle n° 1 | 1761 @ haydn cello concerto 1 allegro molto
+Antonio Vivaldi - Concerto pour deux trompettes | 1720 @ vivaldi concerto two trumpets 537 allegro
+Felix Mendelssohn - Romance sans paroles « Chant de printemps » | 1842 @ mendelssohn spring song 62 6
+Robert Schumann - Le Gai Laboureur | 1848 @ schumann frohlicher landmann
+Franz Schubert - Marche militaire | 1818 @ schubert marche militaire
+Edvard Grieg - Holberg, prélude | 1884 @ grieg holberg suite praeludium
+Antonín Dvořák - Sérénade pour cordes | 1875 @ dvorak serenade strings 22 moderato
+Piotr Ilitch Tchaïkovski - Sérénade pour cordes | 1880 @ tchaikovsky serenade strings 48 pezzo in forma di sonatina
+Piotr Ilitch Tchaïkovski - Capriccio italien | 1880 @ tchaikovsky capriccio italien
+Jean Sibelius - Concerto pour violon | 1904 @ sibelius violin concerto 47 allegro moderato
+Sergueï Rachmaninov - Concerto pour piano n° 3 | 1909 @ rachmaninoff piano concerto 3 allegro ma non tanto
+Claude Debussy - Children's Corner, Doctor Gradus ad Parnassum | 1908 @ debussy doctor gradus ad parnassum
+Maurice Ravel - Ma Mère l'Oye, le jardin féerique | 1910 @ ravel ma mere l oye jardin feerique
+Erik Satie - Gymnopédie n° 3 | 1888 @ satie gymnopedie 3 lent et grave
+Gabriel Fauré - Élégie | 1880 @ faure elegie
+Camille Saint-Saëns - Concerto pour piano n° 2 | 1868 @ saint saens piano concerto 2 allegro scherzando
+Georges Bizet - Jeux d'enfants, galop | 1871 @ bizet jeux d enfants galop
