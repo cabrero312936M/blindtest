@@ -61,6 +61,7 @@ const pastille = j => `<span style="background:${COULEURS[j]}">${esc(etat.joueur
 
 /* ---------- buzzers ---------- */
 function dessineBuzzers() {
+  if (typeof montreQuitter === "function") montreQuitter();
   buzzers.forEach((b, j) => {
     const present = j < etat.n && !horsJeu();
     b.classList.toggle("absent", !present);
@@ -286,6 +287,24 @@ function fin() {
 function erreurAudio(err) {
   ecran.insertAdjacentHTML("beforeend", `<p class="consigne">Lecture impossible (${esc(err && err.name || "erreur")}). Vérifiez la connexion, puis « Passer ce titre ».</p>`);
 }
+
+/* ---------- quitter la partie à tout moment ---------- */
+const quitter = document.getElementById("quitter");
+let delaiQuitter = null;
+function montreQuitter() {
+  quitter.hidden = horsJeu() || etat.phase === "fin";
+  quitter.classList.remove("confirme"); quitter.textContent = "✕ Quitter la partie";
+  clearTimeout(delaiQuitter);
+}
+quitter.addEventListener("click", () => {
+  if (!quitter.classList.contains("confirme")) {   // 1er toucher : on demande confirmation (évite les fausses manœuvres)
+    quitter.classList.add("confirme"); quitter.textContent = "Toucher encore pour quitter";
+    delaiQuitter = setTimeout(montreQuitter, 3000);
+    return;
+  }
+  audio.pause();
+  themes();
+});
 
 /* ---------- barre de progression ---------- */
 (function boucle() {

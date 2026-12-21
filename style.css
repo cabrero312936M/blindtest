@@ -29,7 +29,14 @@ button { font-family: inherit; cursor: pointer; touch-action: none; }
 .buzzer[data-j="2"] { grid-area: hd; }
 .buzzer[data-j="0"] { grid-area: bg; }
 .buzzer[data-j="1"] { grid-area: bd; }
-#centre { grid-area: centre; display: grid; place-items: center; min-width: 0; }
+#centre { grid-area: centre; display: grid; place-items: center; min-width: 0; position: relative; }
+/* quitter la partie : en haut du centre, deux touchers (le premier demande confirmation) */
+#quitter {
+  position: absolute; top: 0; left: 50%; transform: translateX(-50%); white-space: nowrap;
+  border: .3vmin solid rgba(251,246,232,.25); background: rgba(0,0,0,.25); color: rgba(251,246,232,.7);
+  border-radius: 99vmin; padding: 1.2vmin 2.6vmin; font-size: 2.2vmin;
+}
+#quitter.confirme { border-color: var(--j0); background: var(--j0); color: #fff; }
 
 /* ---------- buzzers ---------- */
 .buzzer {
