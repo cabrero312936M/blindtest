@@ -3,46 +3,46 @@ window.THEMES = [
  {
   "id": "fr60",
   "nom": "Français années 60",
-  "n": 305
+  "n": 610
  },
  {
   "id": "fr70",
   "nom": "Français années 70",
-  "n": 304
+  "n": 608
  },
  {
   "id": "fr80",
   "nom": "Français années 80",
-  "n": 301
+  "n": 602
  },
  {
   "id": "fr90",
   "nom": "Français années 90",
-  "n": 300
+  "n": 600
  },
  {
   "id": "fr2000",
   "nom": "Français années 2000",
-  "n": 307
+  "n": 614
  },
  {
   "id": "international",
   "nom": "International",
-  "n": 309
+  "n": 618
  },
  {
   "id": "classique",
   "nom": "Classique",
-  "n": 315
+  "n": 630
  },
  {
   "id": "jazz",
   "nom": "Jazz",
-  "n": 309
+  "n": 618
  },
  {
   "id": "bof",
   "nom": "Musiques de films",
-  "n": 302
+  "n": 604
  }
 ];
