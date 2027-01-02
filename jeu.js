@@ -34,14 +34,37 @@ let etat = { phase: "accueil", n: 4, joueurs: [], ordre: [], i: 0, file: [], ver
 
 /* ---------- sons des buzzers (Web Audio, débloqué au premier toucher) ---------- */
 let ctx = null;
-function audioCtx() {
-  if (!ctx) { const AC = window.AudioContext || window.webkitAudioContext; if (AC) ctx = new AC(); }
-  if (ctx && ctx.state === "suspended") ctx.resume();
+// Quand on quitte le jeu, l'iPad coupe le contexte audio et ne le rend pas toujours : il reste « interrupted »,
+// ou se dit « running » avec une horloge figée. On le ferme donc en partant ; le premier toucher au retour en crée un neuf.
+let sonArret = 0, sonRepere = null;
+function sonPret() {
+  if (!ctx) { const AC = window.AudioContext || window.webkitAudioContext; if (!AC) return null; ctx = new AC(); }
+  if (ctx.state !== "running") try { const p = ctx.resume(); if (p) p.catch(() => {}); } catch (e) {}
   return ctx;
 }
-window.addEventListener("pointerdown", audioCtx, { once: true, capture: true });
+function sonFerme() {
+  const c = ctx; ctx = null; sonArret = 0; sonRepere = null;
+  if (c) try { const p = c.close(); if (p) p.catch(() => {}); } catch (e) {}
+}
+// à chaque geste (iOS n'autorise le son qu'à ce moment-là) : on réveille le contexte, ou on le remplace s'il est mort
+function sonGeste() {
+  if (!(true)) return;
+  const t = performance.now();
+  if (ctx) {
+    const marche = ctx.state === "running";
+    if (marche) sonArret = 0; else if (!sonArret) sonArret = t;
+    const fige = marche && sonRepere && t - sonRepere.t > (sonRepere.c ? 500 : 3000) && ctx.currentTime === sonRepere.c;
+    if (fige || (sonArret && t - sonArret > 1000)) sonFerme();
+  }
+  const c = sonPret();
+  if (c && c.state === "running" && (!sonRepere || t - sonRepere.t > 500)) sonRepere = { t: performance.now(), c: c.currentTime };   // l'horloge peut rester à 0 une bonne seconde au démarrage
+}
+["pointerdown", "touchstart", "pointerup", "touchend", "click", "keydown"].forEach(ev =>
+  window.addEventListener(ev, sonGeste, { capture: true, passive: true }));
+document.addEventListener("visibilitychange", () => { if (document.hidden) sonFerme(); });
+window.addEventListener("pagehide", sonFerme);
 function bip(freqs, duree = 0.35, forme = "square", vol = 0.12) {
-  const c = audioCtx(); if (!c) return;
+  const c = sonPret(); if (!c) return;
   const t = c.currentTime;
   freqs.forEach(f => {
     const o = c.createOscillator(), g = c.createGain();
