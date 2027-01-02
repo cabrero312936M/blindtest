@@ -121,6 +121,8 @@ function verdict(j, bon) {
 
 /* ---------- écrans du centre ---------- */
 const libelle = t => LIBELLES[t.id] || [t.nom, ""];
+const nombre = n => n.toLocaleString("fr-FR");
+const lisJoues = id => { try { return new Set(JSON.parse(localStorage.getItem(CLE_JOUES(id))) || []); } catch (e) { return new Set(); } };
 const themeCourant = () => THEMES.find(t => t.id === reglages.theme);
 
 // 1er écran : le choix du thème
@@ -128,10 +130,10 @@ function themes() {
   etat.phase = "themes";
   audio.pause();
   ecran.innerHTML = `<h1>Blind Test</h1>
-    <p class="consigne">Choisissez un thème</p>
+    <p class="consigne">Choisissez un thème · ${nombre(THEMES.reduce((s, t) => s + t.n, 0))} titres disponibles</p>
     <div class="themes">${THEMES.map(t => {
       const [gros, petit] = libelle(t);
-      return `<button data-id="${esc(t.id)}" class="${t.id === reglages.theme ? "choisi" : ""}"><b>${esc(gros)}</b>${petit ? `<small>${esc(petit)}</small>` : ""}</button>`;
+      return `<button data-id="${esc(t.id)}" class="${t.id === reglages.theme ? "choisi" : ""}"><b>${esc(gros)}</b>${petit ? `<small>${esc(petit)}</small>` : ""}<em>${nombre(t.n)} titres</em></button>`;
     }).join("")}</div>
     <p class="apple">Extraits musicaux fournis par Apple Music · jeu privé, non commercial</p>`;
   ecran.querySelectorAll(".themes button").forEach(b => b.onclick = () => choisitTheme(b.dataset.id));
@@ -154,7 +156,7 @@ function choisitTheme(id) {
 // tire n titres, en priorité ceux pas encore joués sur cet appareil (on repart à zéro quand tout a été joué)
 function tirage(n) {
   const cle = CLE_JOUES(reglages.theme);
-  let joues; try { joues = new Set(JSON.parse(localStorage.getItem(cle)) || []); } catch (e) { joues = new Set(); }
+  let joues = lisJoues(reglages.theme);
   const idx = PISTES.map((_, i) => i);
   let neufs = melange(idx.filter(i => !joues.has(PISTES[i].extrait)));
   if (neufs.length < n) {                       // plus assez de titres neufs : on oublie l'historique
@@ -177,9 +179,10 @@ function accueil() {
   if (!Array.isArray(noms)) noms = ["Joueur 1", "Joueur 2", "Joueur 3", "Joueur 4"];
   const champs = () => Array.from({ length: etat.n }, (_, j) =>
     `<label><i style="background:${COULEURS[j]}"></i><input value="${esc(noms[j] || "Joueur " + (j + 1))}" data-j="${j}" maxlength="12" autocomplete="off"></label>`).join("");
-  const [gros, petit] = libelle(t);
+  const [gros] = libelle(t);
+  const joues = lisJoues(t.id), neufs = PISTES.filter(p => !joues.has(p.extrait)).length;
   ecran.innerHTML = `<h1>${esc(gros)}</h1>
-    <p class="sous">${petit ? esc(petit) + " · " : ""}${PISTES.length} titres · extraits de 30 secondes</p>
+    <p class="sous">${nombre(PISTES.length)} titres${neufs < PISTES.length ? ` · ${nombre(neufs)} pas encore joués` : " disponibles"}</p>
     <p class="consigne">Combien de joueurs ?</p>
     <div class="ligne nb" data-r="n">${[1, 2, 3, 4].map(n => `<button data-v="${n}" class="${n === etat.n ? "choisi" : ""}">${n}</button>`).join("")}</div>
     <div class="joueurs-reglage">${champs()}</div>

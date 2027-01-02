@@ -144,5 +144,6 @@ h1 { margin: 0; font: 400 6vmin/1 var(--titre); letter-spacing: .1em; text-trans
 }
 .themes b { font: 600 2.9vmin/1.1 var(--titre); color: var(--or); }
 .themes small { font-size: 1.8vmin; opacity: .7; }
+.themes em { font-style: normal; font-weight: 600; font-size: 2vmin; color: var(--creme); }
 .themes button.choisi { background: rgba(231,194,106,.18); border-color: var(--or); }
 .themes button:active { transform: scale(.96); }
